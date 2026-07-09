@@ -1,0 +1,1035 @@
+"Notes","State","State Code","Year","Year Code","Single Race 6","Single Race 6 Code",Deaths,Population,Crude Rate,Crude Rate Lower 95% Confidence Interval,Crude Rate Upper 95% Confidence Interval
+,"Alabama","01","2018","2018","Asian","A",Suppressed,73167,Suppressed,Suppressed,Suppressed
+,"Alabama","01","2018","2018","Black or African American","2054-5",14,1310802,1.1,0.6,1.8
+,"Alabama","01","2018","2018","White","2106-3",16,3379955,0.5,0.3,0.8
+,"Alabama","01","2019","2019","Black or African American","2054-5",15,1313291,1.1,0.6,1.9
+,"Alabama","01","2019","2019","White","2106-3",20,3389396,0.6,0.4,0.9
+,"Alabama","01","2020","2020","Asian","A",Suppressed,75551,Suppressed,Suppressed,Suppressed
+,"Alabama","01","2020","2020","Black or African American","2054-5",21,1319751,1.6,1.0,2.4
+,"Alabama","01","2020","2020","White","2106-3",12,3396053,0.4,0.2,0.6
+,"Alabama","01","2021","2021","Asian","A",Suppressed,78140,Suppressed,Suppressed,Suppressed
+,"Alabama","01","2021","2021","Black or African American","2054-5",21,1353084,1.6,1.0,2.4
+,"Alabama","01","2021","2021","White","2106-3",27,3472742,0.8,0.5,1.1
+,"Alabama","01","2021","2021","More than one race","M",Suppressed,94419,Suppressed,Suppressed,Suppressed
+,"Alabama","01","2022","2022","Black or African American","2054-5",16,1358620,1.2,0.7,1.9
+,"Alabama","01","2022","2022","White","2106-3",Suppressed,3494189,Suppressed,Suppressed,Suppressed
+,"Alabama","01","2022","2022","More than one race","M",Suppressed,98991,Suppressed,Suppressed,Suppressed
+,"Alabama","01","2023","2023","Black or African American","2054-5",15,1360275,1.1,0.6,1.8
+,"Alabama","01","2023","2023","White","2106-3",10,3519476,0.3,0.1,0.5
+,"Alabama","01","2024 ","2024","Black or African American","2054-5",Suppressed,1368358,Suppressed,Suppressed,Suppressed
+,"Alabama","01","2024 ","2024","White","2106-3",15,3545537,0.4,0.2,0.7
+,"Alaska","02","2018","2018","American Indian or Alaska Native","1002-5",Suppressed,113516,Suppressed,Suppressed,Suppressed
+,"Alaska","02","2018","2018","White","2106-3",Suppressed,481879,Suppressed,Suppressed,Suppressed
+,"Alaska","02","2019","2019","American Indian or Alaska Native","1002-5",Suppressed,113953,Suppressed,Suppressed,Suppressed
+,"Alaska","02","2019","2019","Black or African American","2054-5",Suppressed,27108,Suppressed,Suppressed,Suppressed
+,"Alaska","02","2019","2019","White","2106-3",Suppressed,477488,Suppressed,Suppressed,Suppressed
+,"Alaska","02","2021","2021","American Indian or Alaska Native","1002-5",Suppressed,114947,Suppressed,Suppressed,Suppressed
+,"Alaska","02","2021","2021","Asian","A",Suppressed,48278,Suppressed,Suppressed,Suppressed
+,"Alaska","02","2021","2021","White","2106-3",Suppressed,472939,Suppressed,Suppressed,Suppressed
+,"Alaska","02","2022","2022","American Indian or Alaska Native","1002-5",Suppressed,115194,Suppressed,Suppressed,Suppressed
+,"Alaska","02","2022","2022","White","2106-3",Suppressed,470101,Suppressed,Suppressed,Suppressed
+,"Alaska","02","2023","2023","Black or African American","2054-5",Suppressed,26911,Suppressed,Suppressed,Suppressed
+,"Alaska","02","2023","2023","White","2106-3",Suppressed,470497,Suppressed,Suppressed,Suppressed
+,"Alaska","02","2024 ","2024","American Indian or Alaska Native","1002-5",Suppressed,114527,Suppressed,Suppressed,Suppressed
+,"Alaska","02","2024 ","2024","White","2106-3",Suppressed,471980,Suppressed,Suppressed,Suppressed
+,"Arizona","04","2018","2018","American Indian or Alaska Native","1002-5",Suppressed,380160,Suppressed,Suppressed,Suppressed
+,"Arizona","04","2018","2018","Black or African American","2054-5",Suppressed,364280,Suppressed,Suppressed,Suppressed
+,"Arizona","04","2018","2018","White","2106-3",20,5937806,0.3,0.2,0.5
+,"Arizona","04","2019","2019","American Indian or Alaska Native","1002-5",Suppressed,385903,Suppressed,Suppressed,Suppressed
+,"Arizona","04","2019","2019","Asian","A",Suppressed,268723,Suppressed,Suppressed,Suppressed
+,"Arizona","04","2019","2019","Black or African American","2054-5",Suppressed,376997,Suppressed,Suppressed,Suppressed
+,"Arizona","04","2019","2019","White","2106-3",16,6013442,0.3,0.2,0.4
+,"Arizona","04","2019","2019","More than one race","M",Suppressed,213483,Suppressed,Suppressed,Suppressed
+,"Arizona","04","2020","2020","American Indian or Alaska Native","1002-5",Suppressed,391444,Suppressed,Suppressed,Suppressed
+,"Arizona","04","2020","2020","Asian","A",Suppressed,281163,Suppressed,Suppressed,Suppressed
+,"Arizona","04","2020","2020","Black or African American","2054-5",Suppressed,395074,Suppressed,Suppressed,Suppressed
+,"Arizona","04","2020","2020","White","2106-3",26,6105819,0.4,0.3,0.6
+,"Arizona","04","2020","2020","More than one race","M",Suppressed,226952,Suppressed,Suppressed,Suppressed
+,"Arizona","04","2021","2021","American Indian or Alaska Native","1002-5",Suppressed,384338,Suppressed,Suppressed,Suppressed
+,"Arizona","04","2021","2021","Asian","A",Suppressed,277804,Suppressed,Suppressed,Suppressed
+,"Arizona","04","2021","2021","Black or African American","2054-5",Suppressed,395177,Suppressed,Suppressed,Suppressed
+,"Arizona","04","2021","2021","White","2106-3",23,5969037,0.4,0.2,0.6
+,"Arizona","04","2022","2022","American Indian or Alaska Native","1002-5",Suppressed,379712,Suppressed,Suppressed,Suppressed
+,"Arizona","04","2022","2022","Black or African American","2054-5",Suppressed,407994,Suppressed,Suppressed,Suppressed
+,"Arizona","04","2022","2022","White","2106-3",20,6024591,0.3,0.2,0.5
+,"Arizona","04","2022","2022","More than one race","M",Suppressed,236099,Suppressed,Suppressed,Suppressed
+,"Arizona","04","2023","2023","American Indian or Alaska Native","1002-5",Suppressed,383596,Suppressed,Suppressed,Suppressed
+,"Arizona","04","2023","2023","Asian","A",Suppressed,303691,Suppressed,Suppressed,Suppressed
+,"Arizona","04","2023","2023","Black or African American","2054-5",Suppressed,422598,Suppressed,Suppressed,Suppressed
+,"Arizona","04","2023","2023","White","2106-3",17,6056359,0.3,0.2,0.4
+,"Arizona","04","2023","2023","More than one race","M",Suppressed,243101,Suppressed,Suppressed,Suppressed
+,"Arizona","04","2024 ","2024","American Indian or Alaska Native","1002-5",Suppressed,389519,Suppressed,Suppressed,Suppressed
+,"Arizona","04","2024 ","2024","Black or African American","2054-5",Suppressed,443135,Suppressed,Suppressed,Suppressed
+,"Arizona","04","2024 ","2024","White","2106-3",15,6137861,0.2,0.1,0.4
+,"Arizona","04","2024 ","2024","More than one race","M",Suppressed,252938,Suppressed,Suppressed,Suppressed
+,"Arkansas","05","2018","2018","Asian","A",Suppressed,50301,Suppressed,Suppressed,Suppressed
+,"Arkansas","05","2018","2018","Black or African American","2054-5",Suppressed,472287,Suppressed,Suppressed,Suppressed
+,"Arkansas","05","2018","2018","White","2106-3",12,2385213,0.5,0.3,0.9
+,"Arkansas","05","2018","2018","More than one race","M",Suppressed,64918,Suppressed,Suppressed,Suppressed
+,"Arkansas","05","2019","2019","Black or African American","2054-5",Suppressed,473048,Suppressed,Suppressed,Suppressed
+,"Arkansas","05","2019","2019","White","2106-3",Suppressed,2385258,Suppressed,Suppressed,Suppressed
+,"Arkansas","05","2020","2020","Asian","A",Suppressed,53246,Suppressed,Suppressed,Suppressed
+,"Arkansas","05","2020","2020","Black or African American","2054-5",12,475874,2.5,1.3,4.4
+,"Arkansas","05","2020","2020","Native Hawaiian or Other Pacific Islander","NHOPI",Suppressed,12835,Suppressed,Suppressed,Suppressed
+,"Arkansas","05","2020","2020","White","2106-3",Suppressed,2388414,Suppressed,Suppressed,Suppressed
+,"Arkansas","05","2021","2021","Black or African American","2054-5",Suppressed,475018,Suppressed,Suppressed,Suppressed
+,"Arkansas","05","2021","2021","Native Hawaiian or Other Pacific Islander","NHOPI",Suppressed,13196,Suppressed,Suppressed,Suppressed
+,"Arkansas","05","2021","2021","White","2106-3",21,2379596,0.9,0.5,1.3
+,"Arkansas","05","2022","2022","Black or African American","2054-5",Suppressed,476278,Suppressed,Suppressed,Suppressed
+,"Arkansas","05","2022","2022","Native Hawaiian or Other Pacific Islander","NHOPI",Suppressed,14365,Suppressed,Suppressed,Suppressed
+,"Arkansas","05","2022","2022","White","2106-3",Suppressed,2391860,Suppressed,Suppressed,Suppressed
+,"Arkansas","05","2023","2023","Asian","A",Suppressed,57743,Suppressed,Suppressed,Suppressed
+,"Arkansas","05","2023","2023","Black or African American","2054-5",10,478247,2.1,1.0,3.8
+,"Arkansas","05","2023","2023","White","2106-3",Suppressed,2405736,Suppressed,Suppressed,Suppressed
+,"Arkansas","05","2024 ","2024","Black or African American","2054-5",Suppressed,480352,Suppressed,Suppressed,Suppressed
+,"Arkansas","05","2024 ","2024","White","2106-3",Suppressed,2415105,Suppressed,Suppressed,Suppressed
+,"California","06","2018","2018","American Indian or Alaska Native","1002-5",Suppressed,651076,Suppressed,Suppressed,Suppressed
+,"California","06","2018","2018","Asian","A",14,6063600,0.2,0.1,0.4
+,"California","06","2018","2018","Black or African American","2054-5",10,2556000,0.4,0.2,0.7
+,"California","06","2018","2018","White","2106-3",53,28531740,0.2,0.1,0.2
+,"California","06","2018","2018","More than one race","M",Suppressed,1554757,Suppressed,Suppressed,Suppressed
+,"California","06","2019","2019","American Indian or Alaska Native","1002-5",Suppressed,649862,Suppressed,Suppressed,Suppressed
+,"California","06","2019","2019","Asian","A",Suppressed,6110945,Suppressed,Suppressed,Suppressed
+,"California","06","2019","2019","Black or African American","2054-5",11,2552757,0.4,0.2,0.8
+,"California","06","2019","2019","Native Hawaiian or Other Pacific Islander","NHOPI",Suppressed,199805,Suppressed,Suppressed,Suppressed
+,"California","06","2019","2019","White","2106-3",43,28424739,0.2,0.1,0.2
+,"California","06","2019","2019","More than one race","M",Suppressed,1574115,Suppressed,Suppressed,Suppressed
+,"California","06","2020","2020","Asian","A",Suppressed,6233297,Suppressed,Suppressed,Suppressed
+,"California","06","2020","2020","Black or African American","2054-5",15,2555258,0.6,0.3,1.0
+,"California","06","2020","2020","Native Hawaiian or Other Pacific Islander","NHOPI",Suppressed,203774,Suppressed,Suppressed,Suppressed
+,"California","06","2020","2020","White","2106-3",55,28073011,0.2,0.1,0.3
+,"California","06","2020","2020","More than one race","M",Suppressed,1635468,Suppressed,Suppressed,Suppressed
+,"California","06","2021","2021","Asian","A",12,6250368,0.2,0.1,0.3
+,"California","06","2021","2021","Black or African American","2054-5",17,2548114,0.7,0.4,1.1
+,"California","06","2021","2021","White","2106-3",63,27902177,0.2,0.2,0.3
+,"California","06","2021","2021","More than one race","M",Suppressed,1657178,Suppressed,Suppressed,Suppressed
+,"California","06","2022","2022","American Indian or Alaska Native","1002-5",Suppressed,672768,Suppressed,Suppressed,Suppressed
+,"California","06","2022","2022","Asian","A",Suppressed,6347727,Suppressed,Suppressed,Suppressed
+,"California","06","2022","2022","Black or African American","2054-5",13,2531957,0.5,0.3,0.9
+,"California","06","2022","2022","Native Hawaiian or Other Pacific Islander","NHOPI",Suppressed,203788,Suppressed,Suppressed,Suppressed
+,"California","06","2022","2022","White","2106-3",39,27607325,0.1,0.1,0.2
+,"California","06","2022","2022","More than one race","M",Suppressed,1665777,Suppressed,Suppressed,Suppressed
+,"California","06","2023","2023","American Indian or Alaska Native","1002-5",Suppressed,677414,Suppressed,Suppressed,Suppressed
+,"California","06","2023","2023","Asian","A",Suppressed,6437876,Suppressed,Suppressed,Suppressed
+,"California","06","2023","2023","Black or African American","2054-5",15,2528093,0.6,0.3,1.0
+,"California","06","2023","2023","White","2106-3",37,27427713,0.1,0.1,0.2
+,"California","06","2023","2023","More than one race","M",Suppressed,1689132,Suppressed,Suppressed,Suppressed
+,"California","06","2024 ","2024","American Indian or Alaska Native","1002-5",Suppressed,716157,Suppressed,Suppressed,Suppressed
+,"California","06","2024 ","2024","Asian","A",13,6711911,0.2,0.1,0.3
+,"California","06","2024 ","2024","Black or African American","2054-5",13,2527183,0.5,0.3,0.9
+,"California","06","2024 ","2024","Native Hawaiian or Other Pacific Islander","NHOPI",Suppressed,208908,Suppressed,Suppressed,Suppressed
+,"California","06","2024 ","2024","White","2106-3",60,27538266,0.2,0.2,0.3
+,"California","06","2024 ","2024","More than one race","M",Suppressed,1728838,Suppressed,Suppressed,Suppressed
+,"Colorado","08","2018","2018","Asian","A",Suppressed,197634,Suppressed,Suppressed,Suppressed
+,"Colorado","08","2018","2018","Black or African American","2054-5",Suppressed,259711,Suppressed,Suppressed,Suppressed
+,"Colorado","08","2018","2018","White","2106-3",Suppressed,4959310,Suppressed,Suppressed,Suppressed
+,"Colorado","08","2019","2019","American Indian or Alaska Native","1002-5",Suppressed,92982,Suppressed,Suppressed,Suppressed
+,"Colorado","08","2019","2019","Asian","A",Suppressed,202664,Suppressed,Suppressed,Suppressed
+,"Colorado","08","2019","2019","White","2106-3",13,5006612,0.3,0.1,0.4
+,"Colorado","08","2020","2020","Black or African American","2054-5",Suppressed,269041,Suppressed,Suppressed,Suppressed
+,"Colorado","08","2020","2020","White","2106-3",12,5033960,0.2,0.1,0.4
+,"Colorado","08","2020","2020","More than one race","M",Suppressed,189133,Suppressed,Suppressed,Suppressed
+,"Colorado","08","2021","2021","Black or African American","2054-5",Suppressed,271768,Suppressed,Suppressed,Suppressed
+,"Colorado","08","2021","2021","White","2106-3",12,5027045,0.2,0.1,0.4
+,"Colorado","08","2021","2021","More than one race","M",Suppressed,193907,Suppressed,Suppressed,Suppressed
+,"Colorado","08","2022","2022","Black or African American","2054-5",Suppressed,276966,Suppressed,Suppressed,Suppressed
+,"Colorado","08","2022","2022","White","2106-3",17,5032844,0.3,0.2,0.5
+,"Colorado","08","2023","2023","Asian","A",Suppressed,225455,Suppressed,Suppressed,Suppressed
+,"Colorado","08","2023","2023","Black or African American","2054-5",Suppressed,282708,Suppressed,Suppressed,Suppressed
+,"Colorado","08","2023","2023","White","2106-3",11,5051985,0.2,0.1,0.4
+,"Colorado","08","2024 ","2024","American Indian or Alaska Native","1002-5",Suppressed,102358,Suppressed,Suppressed,Suppressed
+,"Colorado","08","2024 ","2024","Asian","A",Suppressed,243833,Suppressed,Suppressed,Suppressed
+,"Colorado","08","2024 ","2024","Black or African American","2054-5",Suppressed,295736,Suppressed,Suppressed,Suppressed
+,"Colorado","08","2024 ","2024","White","2106-3",12,5088948,0.2,0.1,0.4
+,"Connecticut","09","2018","2018","Asian","A",Suppressed,173799,Suppressed,Suppressed,Suppressed
+,"Connecticut","09","2018","2018","Black or African American","2054-5",Suppressed,429298,Suppressed,Suppressed,Suppressed
+,"Connecticut","09","2018","2018","White","2106-3",Suppressed,2859280,Suppressed,Suppressed,Suppressed
+,"Connecticut","09","2019","2019","Black or African American","2054-5",Suppressed,434585,Suppressed,Suppressed,Suppressed
+,"Connecticut","09","2019","2019","White","2106-3",Suppressed,2841541,Suppressed,Suppressed,Suppressed
+,"Connecticut","09","2020","2020","Asian","A",Suppressed,178587,Suppressed,Suppressed,Suppressed
+,"Connecticut","09","2020","2020","Black or African American","2054-5",Suppressed,444545,Suppressed,Suppressed,Suppressed
+,"Connecticut","09","2020","2020","White","2106-3",Suppressed,2815645,Suppressed,Suppressed,Suppressed
+,"Connecticut","09","2021","2021","Black or African American","2054-5",Suppressed,457331,Suppressed,Suppressed,Suppressed
+,"Connecticut","09","2021","2021","White","2106-3",Suppressed,2842528,Suppressed,Suppressed,Suppressed
+,"Connecticut","09","2022","2022","Black or African American","2054-5",Suppressed,467161,Suppressed,Suppressed,Suppressed
+,"Connecticut","09","2022","2022","White","2106-3",11,2841487,0.4,0.2,0.7
+,"Connecticut","09","2023","2023","Black or African American","2054-5",Suppressed,473626,Suppressed,Suppressed,Suppressed
+,"Connecticut","09","2023","2023","White","2106-3",Suppressed,2821846,Suppressed,Suppressed,Suppressed
+,"Connecticut","09","2024 ","2024","Black or African American","2054-5",Suppressed,490303,Suppressed,Suppressed,Suppressed
+,"Connecticut","09","2024 ","2024","White","2106-3",Suppressed,2840852,Suppressed,Suppressed,Suppressed
+,"Delaware","10","2018","2018","Black or African American","2054-5",Suppressed,222070,Suppressed,Suppressed,Suppressed
+,"Delaware","10","2019","2019","Black or African American","2054-5",Suppressed,225544,Suppressed,Suppressed,Suppressed
+,"Delaware","10","2020","2020","Asian","A",Suppressed,41543,Suppressed,Suppressed,Suppressed
+,"Delaware","10","2020","2020","Black or African American","2054-5",Suppressed,230739,Suppressed,Suppressed,Suppressed
+,"Delaware","10","2021","2021","Black or African American","2054-5",Suppressed,236621,Suppressed,Suppressed,Suppressed
+,"Delaware","10","2021","2021","White","2106-3",Suppressed,686599,Suppressed,Suppressed,Suppressed
+,"Delaware","10","2022","2022","White","2106-3",Suppressed,692506,Suppressed,Suppressed,Suppressed
+,"Delaware","10","2023","2023","White","2106-3",Suppressed,697094,Suppressed,Suppressed,Suppressed
+,"Delaware","10","2024 ","2024","Black or African American","2054-5",Suppressed,254378,Suppressed,Suppressed,Suppressed
+,"Delaware","10","2024 ","2024","White","2106-3",Suppressed,703988,Suppressed,Suppressed,Suppressed
+,"District of Columbia","11","2018","2018","Asian","A",Suppressed,31025,Suppressed,Suppressed,Suppressed
+,"District of Columbia","11","2018","2018","Black or African American","2054-5",Suppressed,326181,Suppressed,Suppressed,Suppressed
+,"District of Columbia","11","2019","2019","Black or African American","2054-5",Suppressed,324484,Suppressed,Suppressed,Suppressed
+,"District of Columbia","11","2020","2020","Black or African American","2054-5",Suppressed,324186,Suppressed,Suppressed,Suppressed
+,"District of Columbia","11","2020","2020","White","2106-3",Suppressed,329706,Suppressed,Suppressed,Suppressed
+,"District of Columbia","11","2021","2021","Black or African American","2054-5",Suppressed,306925,Suppressed,Suppressed,Suppressed
+,"District of Columbia","11","2021","2021","White","2106-3",Suppressed,307274,Suppressed,Suppressed,Suppressed
+,"District of Columbia","11","2022","2022","Black or African American","2054-5",Suppressed,302568,Suppressed,Suppressed,Suppressed
+,"District of Columbia","11","2022","2022","White","2106-3",Suppressed,310692,Suppressed,Suppressed,Suppressed
+,"District of Columbia","11","2023","2023","Black or African American","2054-5",Suppressed,301204,Suppressed,Suppressed,Suppressed
+,"District of Columbia","11","2023","2023","White","2106-3",Suppressed,316428,Suppressed,Suppressed,Suppressed
+,"District of Columbia","11","2024 ","2024","Black or African American","2054-5",Suppressed,304452,Suppressed,Suppressed,Suppressed
+,"Florida","12","2018","2018","American Indian or Alaska Native","1002-5",Suppressed,106984,Suppressed,Suppressed,Suppressed
+,"Florida","12","2018","2018","Asian","A",Suppressed,631737,Suppressed,Suppressed,Suppressed
+,"Florida","12","2018","2018","Black or African American","2054-5",17,3600121,0.5,0.3,0.8
+,"Florida","12","2018","2018","Native Hawaiian or Other Pacific Islander","NHOPI",Suppressed,24353,Suppressed,Suppressed,Suppressed
+,"Florida","12","2018","2018","White","2106-3",32,16472125,0.2,0.1,0.3
+,"Florida","12","2018","2018","More than one race","M",Suppressed,464005,Suppressed,Suppressed,Suppressed
+,"Florida","12","2019","2019","American Indian or Alaska Native","1002-5",Suppressed,108950,Suppressed,Suppressed,Suppressed
+,"Florida","12","2019","2019","Asian","A",Suppressed,634827,Suppressed,Suppressed,Suppressed
+,"Florida","12","2019","2019","Black or African American","2054-5",30,3633515,0.8,0.6,1.2
+,"Florida","12","2019","2019","White","2106-3",37,16597392,0.2,0.2,0.3
+,"Florida","12","2020","2020","Black or African American","2054-5",32,3692972,0.9,0.6,1.2
+,"Florida","12","2020","2020","White","2106-3",27,16750159,0.2,0.1,0.2
+,"Florida","12","2020","2020","More than one race","M",Suppressed,496085,Suppressed,Suppressed,Suppressed
+,"Florida","12","2021","2021","American Indian or Alaska Native","1002-5",Suppressed,117401,Suppressed,Suppressed,Suppressed
+,"Florida","12","2021","2021","Asian","A",Suppressed,663832,Suppressed,Suppressed,Suppressed
+,"Florida","12","2021","2021","Black or African American","2054-5",57,3710894,1.5,1.2,2.0
+,"Florida","12","2021","2021","White","2106-3",46,16749416,0.3,0.2,0.4
+,"Florida","12","2022","2022","Asian","A",Suppressed,697294,Suppressed,Suppressed,Suppressed
+,"Florida","12","2022","2022","Black or African American","2054-5",20,3773336,0.5,0.3,0.8
+,"Florida","12","2022","2022","White","2106-3",33,17084651,0.2,0.1,0.3
+,"Florida","12","2023","2023","Black or African American","2054-5",29,3829414,0.8,0.5,1.1
+,"Florida","12","2023","2023","White","2106-3",30,17333331,0.2,0.1,0.2
+,"Florida","12","2024 ","2024","Asian","A",Suppressed,792771,Suppressed,Suppressed,Suppressed
+,"Florida","12","2024 ","2024","Black or African American","2054-5",21,3949147,0.5,0.3,0.8
+,"Florida","12","2024 ","2024","White","2106-3",26,17857063,0.1,0.1,0.2
+,"Florida","12","2024 ","2024","More than one race","M",Suppressed,594131,Suppressed,Suppressed,Suppressed
+,"Georgia","13","2018","2018","Asian","A",Suppressed,453488,Suppressed,Suppressed,Suppressed
+,"Georgia","13","2018","2018","Black or African American","2054-5",35,3411145,1.0,0.7,1.4
+,"Georgia","13","2018","2018","White","2106-3",26,6360528,0.4,0.3,0.6
+,"Georgia","13","2019","2019","Asian","A",Suppressed,463966,Suppressed,Suppressed,Suppressed
+,"Georgia","13","2019","2019","Black or African American","2054-5",43,3458147,1.2,0.9,1.7
+,"Georgia","13","2019","2019","White","2106-3",18,6391505,0.3,0.2,0.4
+,"Georgia","13","2019","2019","More than one race","M",Suppressed,235386,Suppressed,Suppressed,Suppressed
+,"Georgia","13","2020","2020","Asian","A",Suppressed,482232,Suppressed,Suppressed,Suppressed
+,"Georgia","13","2020","2020","Black or African American","2054-5",28,3510241,0.8,0.5,1.2
+,"Georgia","13","2020","2020","White","2106-3",19,6399954,0.3,0.2,0.5
+,"Georgia","13","2021","2021","Asian","A",Suppressed,493398,Suppressed,Suppressed,Suppressed
+,"Georgia","13","2021","2021","Black or African American","2054-5",56,3558724,1.6,1.2,2.0
+,"Georgia","13","2021","2021","White","2106-3",36,6418207,0.6,0.4,0.8
+,"Georgia","13","2021","2021","More than one race","M",Suppressed,255229,Suppressed,Suppressed,Suppressed
+,"Georgia","13","2022","2022","Black or African American","2054-5",30,3613543,0.8,0.6,1.2
+,"Georgia","13","2022","2022","White","2106-3",25,6436683,0.4,0.3,0.6
+,"Georgia","13","2023","2023","Asian","A",Suppressed,537487,Suppressed,Suppressed,Suppressed
+,"Georgia","13","2023","2023","Black or African American","2054-5",36,3661752,1.0,0.7,1.4
+,"Georgia","13","2023","2023","White","2106-3",17,6473549,0.3,0.2,0.4
+,"Georgia","13","2024 ","2024","Asian","A",Suppressed,579935,Suppressed,Suppressed,Suppressed
+,"Georgia","13","2024 ","2024","Black or African American","2054-5",30,3703855,0.8,0.5,1.2
+,"Georgia","13","2024 ","2024","White","2106-3",14,6519858,0.2,0.1,0.4
+,"Hawaii","15","2018","2018","Asian","A",Suppressed,534651,Suppressed,Suppressed,Suppressed
+,"Hawaii","15","2018","2018","Native Hawaiian or Other Pacific Islander","NHOPI",Suppressed,144806,Suppressed,Suppressed,Suppressed
+,"Hawaii","15","2019","2019","Asian","A",Suppressed,532190,Suppressed,Suppressed,Suppressed
+,"Hawaii","15","2019","2019","More than one race","M",Suppressed,342288,Suppressed,Suppressed,Suppressed
+,"Hawaii","15","2020","2020","White","2106-3",Suppressed,355055,Suppressed,Suppressed,Suppressed
+,"Hawaii","15","2020","2020","More than one race","M",Suppressed,346441,Suppressed,Suppressed,Suppressed
+,"Hawaii","15","2021","2021","Asian","A",Suppressed,529888,Suppressed,Suppressed,Suppressed
+,"Hawaii","15","2021","2021","Native Hawaiian or Other Pacific Islander","NHOPI",Suppressed,150726,Suppressed,Suppressed,Suppressed
+,"Hawaii","15","2021","2021","More than one race","M",Suppressed,360125,Suppressed,Suppressed,Suppressed
+,"Hawaii","15","2022","2022","Native Hawaiian or Other Pacific Islander","NHOPI",Suppressed,148844,Suppressed,Suppressed,Suppressed
+,"Hawaii","15","2022","2022","More than one race","M",Suppressed,356052,Suppressed,Suppressed,Suppressed
+,"Hawaii","15","2023","2023","Asian","A",Suppressed,535776,Suppressed,Suppressed,Suppressed
+,"Hawaii","15","2023","2023","Native Hawaiian or Other Pacific Islander","NHOPI",Suppressed,147752,Suppressed,Suppressed,Suppressed
+,"Hawaii","15","2023","2023","White","2106-3",Suppressed,361515,Suppressed,Suppressed,Suppressed
+,"Hawaii","15","2023","2023","More than one race","M",Suppressed,353058,Suppressed,Suppressed,Suppressed
+,"Hawaii","15","2024 ","2024","Asian","A",Suppressed,541487,Suppressed,Suppressed,Suppressed
+,"Hawaii","15","2024 ","2024","More than one race","M",Suppressed,354226,Suppressed,Suppressed,Suppressed
+,"Idaho","16","2018","2018","American Indian or Alaska Native","1002-5",Suppressed,30449,Suppressed,Suppressed,Suppressed
+,"Idaho","16","2018","2018","White","2106-3",Suppressed,1632188,Suppressed,Suppressed,Suppressed
+,"Idaho","16","2018","2018","More than one race","M",Suppressed,44094,Suppressed,Suppressed,Suppressed
+,"Idaho","16","2019","2019","American Indian or Alaska Native","1002-5",Suppressed,31120,Suppressed,Suppressed,Suppressed
+,"Idaho","16","2019","2019","White","2106-3",Suppressed,1662365,Suppressed,Suppressed,Suppressed
+,"Idaho","16","2020","2020","White","2106-3",Suppressed,1697299,Suppressed,Suppressed,Suppressed
+,"Idaho","16","2021","2021","Black or African American","2054-5",Suppressed,17786,Suppressed,Suppressed,Suppressed
+,"Idaho","16","2021","2021","Native Hawaiian or Other Pacific Islander","NHOPI",Suppressed,4355,Suppressed,Suppressed,Suppressed
+,"Idaho","16","2021","2021","White","2106-3",Suppressed,1764099,Suppressed,Suppressed,Suppressed
+,"Idaho","16","2022","2022","White","2106-3",Suppressed,1795997,Suppressed,Suppressed,Suppressed
+,"Idaho","16","2023","2023","American Indian or Alaska Native","1002-5",Suppressed,33774,Suppressed,Suppressed,Suppressed
+,"Idaho","16","2023","2023","Asian","A",Suppressed,34265,Suppressed,Suppressed,Suppressed
+,"Idaho","16","2023","2023","Black or African American","2054-5",Suppressed,19766,Suppressed,Suppressed,Suppressed
+,"Idaho","16","2023","2023","White","2106-3",Suppressed,1816589,Suppressed,Suppressed,Suppressed
+,"Idaho","16","2024 ","2024","White","2106-3",Suppressed,1843921,Suppressed,Suppressed,Suppressed
+,"Idaho","16","2024 ","2024","More than one race","M",Suppressed,58079,Suppressed,Suppressed,Suppressed
+,"Illinois","17","2018","2018","Asian","A",Suppressed,748722,Suppressed,Suppressed,Suppressed
+,"Illinois","17","2018","2018","Black or African American","2054-5",Suppressed,1860190,Suppressed,Suppressed,Suppressed
+,"Illinois","17","2018","2018","White","2106-3",16,9791840,0.2,0.1,0.3
+,"Illinois","17","2019","2019","Asian","A",Suppressed,747690,Suppressed,Suppressed,Suppressed
+,"Illinois","17","2019","2019","Black or African American","2054-5",Suppressed,1852516,Suppressed,Suppressed,Suppressed
+,"Illinois","17","2019","2019","White","2106-3",14,9726915,0.1,0.1,0.2
+,"Illinois","17","2020","2020","Asian","A",Suppressed,760289,Suppressed,Suppressed,Suppressed
+,"Illinois","17","2020","2020","Black or African American","2054-5",13,1852475,0.7,0.4,1.2
+,"Illinois","17","2020","2020","White","2106-3",23,9620497,0.2,0.2,0.4
+,"Illinois","17","2021","2021","Black or African American","2054-5",17,1866607,0.9,0.5,1.5
+,"Illinois","17","2021","2021","White","2106-3",30,9668380,0.3,0.2,0.4
+,"Illinois","17","2022","2022","Asian","A",Suppressed,787633,Suppressed,Suppressed,Suppressed
+,"Illinois","17","2022","2022","Black or African American","2054-5",20,1851472,1.1,0.7,1.7
+,"Illinois","17","2022","2022","White","2106-3",17,9572606,0.2,0.1,0.3
+,"Illinois","17","2022","2022","More than one race","M",Suppressed,282396,Suppressed,Suppressed,Suppressed
+,"Illinois","17","2023","2023","Asian","A",Suppressed,793760,Suppressed,Suppressed,Suppressed
+,"Illinois","17","2023","2023","Black or African American","2054-5",11,1836105,0.6,0.3,1.1
+,"Illinois","17","2023","2023","White","2106-3",22,9540695,0.2,0.1,0.3
+,"Illinois","17","2024 ","2024","Black or African American","2054-5",14,1848198,0.8,0.4,1.3
+,"Illinois","17","2024 ","2024","White","2106-3",17,9599046,0.2,0.1,0.3
+,"Indiana","18","2018","2018","Black or African American","2054-5",Suppressed,658729,Suppressed,Suppressed,Suppressed
+,"Indiana","18","2018","2018","White","2106-3",19,5694468,0.3,0.2,0.5
+,"Indiana","18","2019","2019","Black or African American","2054-5",Suppressed,669596,Suppressed,Suppressed,Suppressed
+,"Indiana","18","2019","2019","White","2106-3",29,5709592,0.5,0.3,0.7
+,"Indiana","18","2020","2020","Black or African American","2054-5",Suppressed,681501,Suppressed,Suppressed,Suppressed
+,"Indiana","18","2020","2020","White","2106-3",25,5707819,0.4,0.3,0.6
+,"Indiana","18","2021","2021","American Indian or Alaska Native","1002-5",Suppressed,30234,Suppressed,Suppressed,Suppressed
+,"Indiana","18","2021","2021","Asian","A",Suppressed,184780,Suppressed,Suppressed,Suppressed
+,"Indiana","18","2021","2021","Black or African American","2054-5",Suppressed,695117,Suppressed,Suppressed,Suppressed
+,"Indiana","18","2021","2021","White","2106-3",30,5732894,0.5,0.4,0.7
+,"Indiana","18","2022","2022","Black or African American","2054-5",Suppressed,704235,Suppressed,Suppressed,Suppressed
+,"Indiana","18","2022","2022","White","2106-3",23,5736944,0.4,0.3,0.6
+,"Indiana","18","2023","2023","Black or African American","2054-5",Suppressed,715156,Suppressed,Suppressed,Suppressed
+,"Indiana","18","2023","2023","White","2106-3",22,5743468,0.4,0.2,0.6
+,"Indiana","18","2024 ","2024","Asian","A",Suppressed,214430,Suppressed,Suppressed,Suppressed
+,"Indiana","18","2024 ","2024","Black or African American","2054-5",Suppressed,735661,Suppressed,Suppressed,Suppressed
+,"Indiana","18","2024 ","2024","White","2106-3",12,5759679,0.2,0.1,0.4
+,"Iowa","19","2018","2018","American Indian or Alaska Native","1002-5",Suppressed,16681,Suppressed,Suppressed,Suppressed
+,"Iowa","19","2018","2018","White","2106-3",Suppressed,2864126,Suppressed,Suppressed,Suppressed
+,"Iowa","19","2019","2019","White","2106-3",Suppressed,2859080,Suppressed,Suppressed,Suppressed
+,"Iowa","19","2020","2020","Black or African American","2054-5",Suppressed,132706,Suppressed,Suppressed,Suppressed
+,"Iowa","19","2020","2020","Native Hawaiian or Other Pacific Islander","NHOPI",Suppressed,5536,Suppressed,Suppressed,Suppressed
+,"Iowa","19","2020","2020","White","2106-3",Suppressed,2855523,Suppressed,Suppressed,Suppressed
+,"Iowa","19","2021","2021","American Indian or Alaska Native","1002-5",Suppressed,18190,Suppressed,Suppressed,Suppressed
+,"Iowa","19","2021","2021","Black or African American","2054-5",Suppressed,137863,Suppressed,Suppressed,Suppressed
+,"Iowa","19","2021","2021","White","2106-3",16,2875490,0.6,0.3,0.9
+,"Iowa","19","2022","2022","Black or African American","2054-5",Suppressed,141178,Suppressed,Suppressed,Suppressed
+,"Iowa","19","2022","2022","Native Hawaiian or Other Pacific Islander","NHOPI",Suppressed,7382,Suppressed,Suppressed,Suppressed
+,"Iowa","19","2022","2022","White","2106-3",Suppressed,2874863,Suppressed,Suppressed,Suppressed
+,"Iowa","19","2023","2023","Black or African American","2054-5",Suppressed,144668,Suppressed,Suppressed,Suppressed
+,"Iowa","19","2023","2023","White","2106-3",Suppressed,2874673,Suppressed,Suppressed,Suppressed
+,"Iowa","19","2023","2023","More than one race","M",Suppressed,71000,Suppressed,Suppressed,Suppressed
+,"Iowa","19","2024 ","2024","Black or African American","2054-5",Suppressed,153983,Suppressed,Suppressed,Suppressed
+,"Iowa","19","2024 ","2024","White","2106-3",Suppressed,2884435,Suppressed,Suppressed,Suppressed
+,"Kansas","20","2018","2018","Black or African American","2054-5",Suppressed,178618,Suppressed,Suppressed,Suppressed
+,"Kansas","20","2018","2018","White","2106-3",Suppressed,2515351,Suppressed,Suppressed,Suppressed
+,"Kansas","20","2019","2019","Black or African American","2054-5",Suppressed,178725,Suppressed,Suppressed,Suppressed
+,"Kansas","20","2019","2019","Native Hawaiian or Other Pacific Islander","NHOPI",Suppressed,3687,Suppressed,Suppressed,Suppressed
+,"Kansas","20","2019","2019","White","2106-3",Suppressed,2513846,Suppressed,Suppressed,Suppressed
+,"Kansas","20","2020","2020","Black or African American","2054-5",Suppressed,179638,Suppressed,Suppressed,Suppressed
+,"Kansas","20","2020","2020","White","2106-3",Suppressed,2508194,Suppressed,Suppressed,Suppressed
+,"Kansas","20","2021","2021","Asian","A",Suppressed,94163,Suppressed,Suppressed,Suppressed
+,"Kansas","20","2021","2021","Black or African American","2054-5",Suppressed,181676,Suppressed,Suppressed,Suppressed
+,"Kansas","20","2021","2021","Native Hawaiian or Other Pacific Islander","NHOPI",Suppressed,4083,Suppressed,Suppressed,Suppressed
+,"Kansas","20","2021","2021","White","2106-3",Suppressed,2522698,Suppressed,Suppressed,Suppressed
+,"Kansas","20","2022","2022","Asian","A",Suppressed,94616,Suppressed,Suppressed,Suppressed
+,"Kansas","20","2022","2022","Black or African American","2054-5",Suppressed,182656,Suppressed,Suppressed,Suppressed
+,"Kansas","20","2022","2022","White","2106-3",Suppressed,2521658,Suppressed,Suppressed,Suppressed
+,"Kansas","20","2022","2022","More than one race","M",Suppressed,97598,Suppressed,Suppressed,Suppressed
+,"Kansas","20","2023","2023","White","2106-3",Suppressed,2524491,Suppressed,Suppressed,Suppressed
+,"Kansas","20","2024 ","2024","Black or African American","2054-5",Suppressed,185502,Suppressed,Suppressed,Suppressed
+,"Kansas","20","2024 ","2024","White","2106-3",Suppressed,2537393,Suppressed,Suppressed,Suppressed
+,"Kentucky","21","2018","2018","Asian","A",Suppressed,72806,Suppressed,Suppressed,Suppressed
+,"Kentucky","21","2018","2018","Black or African American","2054-5",Suppressed,375972,Suppressed,Suppressed,Suppressed
+,"Kentucky","21","2018","2018","White","2106-3",23,3913936,0.6,0.4,0.9
+,"Kentucky","21","2019","2019","Black or African American","2054-5",Suppressed,378479,Suppressed,Suppressed,Suppressed
+,"Kentucky","21","2019","2019","Native Hawaiian or Other Pacific Islander","NHOPI",Suppressed,4192,Suppressed,Suppressed,Suppressed
+,"Kentucky","21","2019","2019","White","2106-3",16,3909923,0.4,0.2,0.7
+,"Kentucky","21","2020","2020","Black or African American","2054-5",Suppressed,382113,Suppressed,Suppressed,Suppressed
+,"Kentucky","21","2020","2020","White","2106-3",22,3907588,0.6,0.4,0.9
+,"Kentucky","21","2021","2021","Black or African American","2054-5",Suppressed,389241,Suppressed,Suppressed,Suppressed
+,"Kentucky","21","2021","2021","White","2106-3",20,3926400,0.5,0.3,0.8
+,"Kentucky","21","2022","2022","Black or African American","2054-5",Suppressed,391006,Suppressed,Suppressed,Suppressed
+,"Kentucky","21","2022","2022","White","2106-3",11,3920114,0.3,0.1,0.5
+,"Kentucky","21","2023","2023","Black or African American","2054-5",Suppressed,396045,Suppressed,Suppressed,Suppressed
+,"Kentucky","21","2023","2023","White","2106-3",19,3922637,0.5,0.3,0.8
+,"Kentucky","21","2024 ","2024","Asian","A",Suppressed,94382,Suppressed,Suppressed,Suppressed
+,"Kentucky","21","2024 ","2024","Black or African American","2054-5",Suppressed,409870,Suppressed,Suppressed,Suppressed
+,"Kentucky","21","2024 ","2024","White","2106-3",14,3949272,0.4,0.2,0.6
+,"Louisiana","22","2018","2018","Black or African American","2054-5",15,1526090,1.0,0.6,1.6
+,"Louisiana","22","2018","2018","White","2106-3",Suppressed,2930432,Suppressed,Suppressed,Suppressed
+,"Louisiana","22","2018","2018","More than one race","M",Suppressed,79796,Suppressed,Suppressed,Suppressed
+,"Louisiana","22","2019","2019","Asian","A",Suppressed,84192,Suppressed,Suppressed,Suppressed
+,"Louisiana","22","2019","2019","Black or African American","2054-5",15,1524733,1.0,0.6,1.6
+,"Louisiana","22","2019","2019","White","2106-3",10,2918843,0.3,0.2,0.6
+,"Louisiana","22","2020","2020","Black or African American","2054-5",20,1528900,1.3,0.8,2.0
+,"Louisiana","22","2020","2020","White","2106-3",13,2906906,0.4,0.2,0.8
+,"Louisiana","22","2021","2021","Black or African American","2054-5",26,1524944,1.7,1.1,2.5
+,"Louisiana","22","2021","2021","White","2106-3",18,2886564,0.6,0.4,1.0
+,"Louisiana","22","2022","2022","Black or African American","2054-5",13,1504750,0.9,0.5,1.5
+,"Louisiana","22","2022","2022","White","2106-3",Suppressed,2868945,Suppressed,Suppressed,Suppressed
+,"Louisiana","22","2023","2023","American Indian or Alaska Native","1002-5",Suppressed,40512,Suppressed,Suppressed,Suppressed
+,"Louisiana","22","2023","2023","Black or African American","2054-5",17,1491010,1.1,0.7,1.8
+,"Louisiana","22","2023","2023","White","2106-3",Suppressed,2860981,Suppressed,Suppressed,Suppressed
+,"Louisiana","22","2024 ","2024","Black or African American","2054-5",11,1498009,0.7,0.4,1.3
+,"Louisiana","22","2024 ","2024","White","2106-3",Suppressed,2864437,Suppressed,Suppressed,Suppressed
+,"Maine","23","2018","2018","White","2106-3",Suppressed,1265648,Suppressed,Suppressed,Suppressed
+,"Maine","23","2019","2019","Black or African American","2054-5",Suppressed,22691,Suppressed,Suppressed,Suppressed
+,"Maine","23","2019","2019","White","2106-3",Suppressed,1269326,Suppressed,Suppressed,Suppressed
+,"Maine","23","2020","2020","White","2106-3",Suppressed,1273121,Suppressed,Suppressed,Suppressed
+,"Maine","23","2021","2021","Black or African American","2054-5",Suppressed,24915,Suppressed,Suppressed,Suppressed
+,"Maine","23","2021","2021","White","2106-3",Suppressed,1292011,Suppressed,Suppressed,Suppressed
+,"Maine","23","2022","2022","White","2106-3",Suppressed,1301207,Suppressed,Suppressed,Suppressed
+,"Maine","23","2023","2023","White","2106-3",Suppressed,1307850,Suppressed,Suppressed,Suppressed
+,"Maine","23","2024 ","2024","White","2106-3",Suppressed,1310140,Suppressed,Suppressed,Suppressed
+,"Maryland","24","2018","2018","Asian","A",Suppressed,405682,Suppressed,Suppressed,Suppressed
+,"Maryland","24","2018","2018","Black or African American","2054-5",Suppressed,1867592,Suppressed,Suppressed,Suppressed
+,"Maryland","24","2018","2018","Native Hawaiian or Other Pacific Islander","NHOPI",Suppressed,6746,Suppressed,Suppressed,Suppressed
+,"Maryland","24","2018","2018","White","2106-3",Suppressed,3552355,Suppressed,Suppressed,Suppressed
+,"Maryland","24","2019","2019","Asian","A",Suppressed,406303,Suppressed,Suppressed,Suppressed
+,"Maryland","24","2019","2019","Black or African American","2054-5",12,1878645,0.6,0.3,1.1
+,"Maryland","24","2019","2019","White","2106-3",Suppressed,3539444,Suppressed,Suppressed,Suppressed
+,"Maryland","24","2020","2020","Black or African American","2054-5",10,1894597,0.5,0.3,1.0
+,"Maryland","24","2020","2020","White","2106-3",Suppressed,3515375,Suppressed,Suppressed,Suppressed
+,"Maryland","24","2021","2021","Asian","A",Suppressed,427264,Suppressed,Suppressed,Suppressed
+,"Maryland","24","2021","2021","Black or African American","2054-5",13,1937665,0.7,0.4,1.1
+,"Maryland","24","2021","2021","White","2106-3",12,3560883,0.3,0.2,0.6
+,"Maryland","24","2022","2022","Black or African American","2054-5",15,1951658,0.8,0.4,1.3
+,"Maryland","24","2022","2022","White","2106-3",10,3530719,0.3,0.1,0.5
+,"Maryland","24","2023","2023","Black or African American","2054-5",Suppressed,1950664,Suppressed,Suppressed,Suppressed
+,"Maryland","24","2023","2023","White","2106-3",Suppressed,3534025,Suppressed,Suppressed,Suppressed
+,"Maryland","24","2024 ","2024","Black or African American","2054-5",14,1976758,0.7,0.4,1.2
+,"Maryland","24","2024 ","2024","White","2106-3",Suppressed,3551301,Suppressed,Suppressed,Suppressed
+,"Massachusetts","25","2018","2018","American Indian or Alaska Native","1002-5",Suppressed,34112,Suppressed,Suppressed,Suppressed
+,"Massachusetts","25","2018","2018","Asian","A",Suppressed,492508,Suppressed,Suppressed,Suppressed
+,"Massachusetts","25","2018","2018","Black or African American","2054-5",Suppressed,617097,Suppressed,Suppressed,Suppressed
+,"Massachusetts","25","2018","2018","White","2106-3",10,5577194,0.2,0.1,0.3
+,"Massachusetts","25","2019","2019","Asian","A",Suppressed,497517,Suppressed,Suppressed,Suppressed
+,"Massachusetts","25","2019","2019","Black or African American","2054-5",Suppressed,621902,Suppressed,Suppressed,Suppressed
+,"Massachusetts","25","2019","2019","White","2106-3",Suppressed,5554165,Suppressed,Suppressed,Suppressed
+,"Massachusetts","25","2020","2020","Asian","A",Suppressed,512509,Suppressed,Suppressed,Suppressed
+,"Massachusetts","25","2020","2020","Black or African American","2054-5",Suppressed,634206,Suppressed,Suppressed,Suppressed
+,"Massachusetts","25","2020","2020","White","2106-3",14,5522830,0.3,0.1,0.4
+,"Massachusetts","25","2021","2021","Black or African American","2054-5",Suppressed,650915,Suppressed,Suppressed,Suppressed
+,"Massachusetts","25","2021","2021","White","2106-3",11,5576809,0.2,0.1,0.4
+,"Massachusetts","25","2022","2022","Black or African American","2054-5",Suppressed,660810,Suppressed,Suppressed,Suppressed
+,"Massachusetts","25","2022","2022","White","2106-3",12,5546349,0.2,0.1,0.4
+,"Massachusetts","25","2023","2023","Black or African American","2054-5",Suppressed,675303,Suppressed,Suppressed,Suppressed
+,"Massachusetts","25","2023","2023","White","2106-3",Suppressed,5530361,Suppressed,Suppressed,Suppressed
+,"Massachusetts","25","2024 ","2024","Black or African American","2054-5",Suppressed,708951,Suppressed,Suppressed,Suppressed
+,"Massachusetts","25","2024 ","2024","White","2106-3",14,5572524,0.3,0.1,0.4
+,"Michigan","26","2018","2018","Black or African American","2054-5",10,1408392,0.7,0.3,1.3
+,"Michigan","26","2018","2018","Native Hawaiian or Other Pacific Islander","NHOPI",Suppressed,4142,Suppressed,Suppressed,Suppressed
+,"Michigan","26","2018","2018","White","2106-3",21,7923927,0.3,0.2,0.4
+,"Michigan","26","2019","2019","American Indian or Alaska Native","1002-5",Suppressed,73865,Suppressed,Suppressed,Suppressed
+,"Michigan","26","2019","2019","Black or African American","2054-5",11,1407890,0.8,0.4,1.4
+,"Michigan","26","2019","2019","White","2106-3",22,7911567,0.3,0.2,0.4
+,"Michigan","26","2020","2020","American Indian or Alaska Native","1002-5",Suppressed,73658,Suppressed,Suppressed,Suppressed
+,"Michigan","26","2020","2020","Asian","A",Suppressed,338185,Suppressed,Suppressed,Suppressed
+,"Michigan","26","2020","2020","Black or African American","2054-5",13,1405195,0.9,0.5,1.6
+,"Michigan","26","2020","2020","White","2106-3",23,7881327,0.3,0.2,0.4
+,"Michigan","26","2021","2021","American Indian or Alaska Native","1002-5",Suppressed,75117,Suppressed,Suppressed,Suppressed
+,"Michigan","26","2021","2021","Black or African American","2054-5",12,1419656,0.8,0.4,1.5
+,"Michigan","26","2021","2021","White","2106-3",20,7935511,0.3,0.2,0.4
+,"Michigan","26","2021","2021","More than one race","M",Suppressed,272632,Suppressed,Suppressed,Suppressed
+,"Michigan","26","2022","2022","Asian","A",Suppressed,352444,Suppressed,Suppressed,Suppressed
+,"Michigan","26","2022","2022","Black or African American","2054-5",16,1418343,1.1,0.6,1.8
+,"Michigan","26","2022","2022","White","2106-3",18,7906333,0.2,0.1,0.4
+,"Michigan","26","2023","2023","Black or African American","2054-5",Suppressed,1416157,Suppressed,Suppressed,Suppressed
+,"Michigan","26","2023","2023","White","2106-3",15,7898677,0.2,0.1,0.3
+,"Michigan","26","2024 ","2024","Black or African American","2054-5",Suppressed,1426504,Suppressed,Suppressed,Suppressed
+,"Michigan","26","2024 ","2024","White","2106-3",15,7930610,0.2,0.1,0.3
+,"Minnesota","27","2018","2018","Black or African American","2054-5",Suppressed,380414,Suppressed,Suppressed,Suppressed
+,"Minnesota","27","2018","2018","White","2106-3",Suppressed,4718176,Suppressed,Suppressed,Suppressed
+,"Minnesota","27","2019","2019","American Indian or Alaska Native","1002-5",Suppressed,77479,Suppressed,Suppressed,Suppressed
+,"Minnesota","27","2019","2019","Asian","A",Suppressed,292507,Suppressed,Suppressed,Suppressed
+,"Minnesota","27","2019","2019","Black or African American","2054-5",Suppressed,395556,Suppressed,Suppressed,Suppressed
+,"Minnesota","27","2019","2019","White","2106-3",Suppressed,4723931,Suppressed,Suppressed,Suppressed
+,"Minnesota","27","2020","2020","Asian","A",Suppressed,301058,Suppressed,Suppressed,Suppressed
+,"Minnesota","27","2020","2020","Black or African American","2054-5",Suppressed,409573,Suppressed,Suppressed,Suppressed
+,"Minnesota","27","2020","2020","White","2106-3",Suppressed,4711873,Suppressed,Suppressed,Suppressed
+,"Minnesota","27","2020","2020","More than one race","M",Suppressed,152703,Suppressed,Suppressed,Suppressed
+,"Minnesota","27","2021","2021","American Indian or Alaska Native","1002-5",Suppressed,79214,Suppressed,Suppressed,Suppressed
+,"Minnesota","27","2021","2021","Asian","A",Suppressed,306706,Suppressed,Suppressed,Suppressed
+,"Minnesota","27","2021","2021","White","2106-3",14,4735626,0.3,0.2,0.5
+,"Minnesota","27","2021","2021","More than one race","M",Suppressed,157274,Suppressed,Suppressed,Suppressed
+,"Minnesota","27","2022","2022","American Indian or Alaska Native","1002-5",Suppressed,78885,Suppressed,Suppressed,Suppressed
+,"Minnesota","27","2022","2022","Asian","A",Suppressed,313223,Suppressed,Suppressed,Suppressed
+,"Minnesota","27","2022","2022","Black or African American","2054-5",Suppressed,437333,Suppressed,Suppressed,Suppressed
+,"Minnesota","27","2022","2022","White","2106-3",Suppressed,4722046,Suppressed,Suppressed,Suppressed
+,"Minnesota","27","2023","2023","American Indian or Alaska Native","1002-5",Suppressed,81410,Suppressed,Suppressed,Suppressed
+,"Minnesota","27","2023","2023","Black or African American","2054-5",Suppressed,450487,Suppressed,Suppressed,Suppressed
+,"Minnesota","27","2023","2023","White","2106-3",Suppressed,4719651,Suppressed,Suppressed,Suppressed
+,"Minnesota","27","2023","2023","More than one race","M",Suppressed,164559,Suppressed,Suppressed,Suppressed
+,"Minnesota","27","2024 ","2024","American Indian or Alaska Native","1002-5",Suppressed,84204,Suppressed,Suppressed,Suppressed
+,"Minnesota","27","2024 ","2024","Asian","A",Suppressed,332830,Suppressed,Suppressed,Suppressed
+,"Minnesota","27","2024 ","2024","Black or African American","2054-5",Suppressed,476525,Suppressed,Suppressed,Suppressed
+,"Minnesota","27","2024 ","2024","Native Hawaiian or Other Pacific Islander","NHOPI",Suppressed,5524,Suppressed,Suppressed,Suppressed
+,"Minnesota","27","2024 ","2024","White","2106-3",Suppressed,4723898,Suppressed,Suppressed,Suppressed
+,"Minnesota","27","2024 ","2024","More than one race","M",Suppressed,170170,Suppressed,Suppressed,Suppressed
+,"Mississippi","28","2018","2018","Black or African American","2054-5",Suppressed,1128912,Suppressed,Suppressed,Suppressed
+,"Mississippi","28","2018","2018","White","2106-3",Suppressed,1766301,Suppressed,Suppressed,Suppressed
+,"Mississippi","28","2019","2019","Black or African American","2054-5",16,1124559,1.4,0.8,2.3
+,"Mississippi","28","2019","2019","White","2106-3",Suppressed,1758081,Suppressed,Suppressed,Suppressed
+,"Mississippi","28","2020","2020","Black or African American","2054-5",11,1123913,1.0,0.5,1.8
+,"Mississippi","28","2020","2020","White","2106-3",Suppressed,1748392,Suppressed,Suppressed,Suppressed
+,"Mississippi","28","2021","2021","American Indian or Alaska Native","1002-5",Suppressed,18851,Suppressed,Suppressed,Suppressed
+,"Mississippi","28","2021","2021","Black or African American","2054-5",22,1119623,2.0,1.2,3.0
+,"Mississippi","28","2021","2021","White","2106-3",14,1733991,0.8,0.4,1.4
+,"Mississippi","28","2021","2021","More than one race","M",Suppressed,42076,Suppressed,Suppressed,Suppressed
+,"Mississippi","28","2022","2022","Black or African American","2054-5",12,1110533,1.1,0.6,1.9
+,"Mississippi","28","2022","2022","White","2106-3",Suppressed,1729691,Suppressed,Suppressed,Suppressed
+,"Mississippi","28","2023","2023","American Indian or Alaska Native","1002-5",Suppressed,19350,Suppressed,Suppressed,Suppressed
+,"Mississippi","28","2023","2023","Black or African American","2054-5",12,1111684,1.1,0.6,1.9
+,"Mississippi","28","2023","2023","White","2106-3",Suppressed,1726482,Suppressed,Suppressed,Suppressed
+,"Mississippi","28","2024 ","2024","Asian","A",Suppressed,37950,Suppressed,Suppressed,Suppressed
+,"Mississippi","28","2024 ","2024","Black or African American","2054-5",10,1110314,0.9,0.4,1.7
+,"Mississippi","28","2024 ","2024","White","2106-3",Suppressed,1725681,Suppressed,Suppressed,Suppressed
+,"Missouri","29","2018","2018","Asian","A",Suppressed,131046,Suppressed,Suppressed,Suppressed
+,"Missouri","29","2018","2018","Black or African American","2054-5",Suppressed,724529,Suppressed,Suppressed,Suppressed
+,"Missouri","29","2018","2018","White","2106-3",18,5082571,0.4,0.2,0.6
+,"Missouri","29","2019","2019","Asian","A",Suppressed,133312,Suppressed,Suppressed,Suppressed
+,"Missouri","29","2019","2019","Black or African American","2054-5",Suppressed,725579,Suppressed,Suppressed,Suppressed
+,"Missouri","29","2019","2019","White","2106-3",10,5086188,0.2,0.1,0.4
+,"Missouri","29","2020","2020","Black or African American","2054-5",11,725295,1.5,0.8,2.7
+,"Missouri","29","2020","2020","White","2106-3",26,5089565,0.5,0.3,0.7
+,"Missouri","29","2020","2020","More than one race","M",Suppressed,152837,Suppressed,Suppressed,Suppressed
+,"Missouri","29","2021","2021","American Indian or Alaska Native","1002-5",Suppressed,37409,Suppressed,Suppressed,Suppressed
+,"Missouri","29","2021","2021","Black or African American","2054-5",Suppressed,727065,Suppressed,Suppressed,Suppressed
+,"Missouri","29","2021","2021","White","2106-3",25,5095927,0.5,0.3,0.7
+,"Missouri","29","2021","2021","More than one race","M",Suppressed,158385,Suppressed,Suppressed,Suppressed
+,"Missouri","29","2022","2022","Asian","A",Suppressed,142623,Suppressed,Suppressed,Suppressed
+,"Missouri","29","2022","2022","Black or African American","2054-5",Suppressed,725317,Suppressed,Suppressed,Suppressed
+,"Missouri","29","2022","2022","White","2106-3",14,5095625,0.3,0.2,0.5
+,"Missouri","29","2023","2023","Asian","A",Suppressed,144255,Suppressed,Suppressed,Suppressed
+,"Missouri","29","2023","2023","Black or African American","2054-5",11,725454,1.5,0.8,2.7
+,"Missouri","29","2023","2023","White","2106-3",12,5104983,0.2,0.1,0.4
+,"Missouri","29","2024 ","2024","Asian","A",Suppressed,157426,Suppressed,Suppressed,Suppressed
+,"Missouri","29","2024 ","2024","Black or African American","2054-5",Suppressed,732670,Suppressed,Suppressed,Suppressed
+,"Missouri","29","2024 ","2024","White","2106-3",16,5125212,0.3,0.2,0.5
+,"Missouri","29","2024 ","2024","More than one race","M",Suppressed,175329,Suppressed,Suppressed,Suppressed
+,"Montana","30","2018","2018","Black or African American","2054-5",Suppressed,6237,Suppressed,Suppressed,Suppressed
+,"Montana","30","2018","2018","White","2106-3",Suppressed,945132,Suppressed,Suppressed,Suppressed
+,"Montana","30","2019","2019","American Indian or Alaska Native","1002-5",Suppressed,71096,Suppressed,Suppressed,Suppressed
+,"Montana","30","2019","2019","White","2106-3",Suppressed,950211,Suppressed,Suppressed,Suppressed
+,"Montana","30","2020","2020","American Indian or Alaska Native","1002-5",Suppressed,71078,Suppressed,Suppressed,Suppressed
+,"Montana","30","2020","2020","White","2106-3",Suppressed,959778,Suppressed,Suppressed,Suppressed
+,"Montana","30","2021","2021","American Indian or Alaska Native","1002-5",Suppressed,72551,Suppressed,Suppressed,Suppressed
+,"Montana","30","2021","2021","White","2106-3",Suppressed,980015,Suppressed,Suppressed,Suppressed
+,"Montana","30","2022","2022","American Indian or Alaska Native","1002-5",Suppressed,72451,Suppressed,Suppressed,Suppressed
+,"Montana","30","2022","2022","White","2106-3",Suppressed,996179,Suppressed,Suppressed,Suppressed
+,"Montana","30","2023","2023","American Indian or Alaska Native","1002-5",Suppressed,72887,Suppressed,Suppressed,Suppressed
+,"Montana","30","2023","2023","White","2106-3",Suppressed,1004899,Suppressed,Suppressed,Suppressed
+,"Montana","30","2023","2023","More than one race","M",Suppressed,34610,Suppressed,Suppressed,Suppressed
+,"Montana","30","2024 ","2024","White","2106-3",Suppressed,1008299,Suppressed,Suppressed,Suppressed
+,"Nebraska","31","2018","2018","American Indian or Alaska Native","1002-5",Suppressed,28663,Suppressed,Suppressed,Suppressed
+,"Nebraska","31","2018","2018","Black or African American","2054-5",Suppressed,98757,Suppressed,Suppressed,Suppressed
+,"Nebraska","31","2018","2018","White","2106-3",Suppressed,1703446,Suppressed,Suppressed,Suppressed
+,"Nebraska","31","2019","2019","American Indian or Alaska Native","1002-5",Suppressed,29285,Suppressed,Suppressed,Suppressed
+,"Nebraska","31","2019","2019","White","2106-3",Suppressed,1704129,Suppressed,Suppressed,Suppressed
+,"Nebraska","31","2020","2020","Black or African American","2054-5",Suppressed,102414,Suppressed,Suppressed,Suppressed
+,"Nebraska","31","2020","2020","White","2106-3",Suppressed,1701816,Suppressed,Suppressed,Suppressed
+,"Nebraska","31","2021","2021","Black or African American","2054-5",Suppressed,104653,Suppressed,Suppressed,Suppressed
+,"Nebraska","31","2021","2021","White","2106-3",Suppressed,1721884,Suppressed,Suppressed,Suppressed
+,"Nebraska","31","2022","2022","Black or African American","2054-5",Suppressed,105601,Suppressed,Suppressed,Suppressed
+,"Nebraska","31","2022","2022","White","2106-3",Suppressed,1721883,Suppressed,Suppressed,Suppressed
+,"Nebraska","31","2023","2023","Black or African American","2054-5",Suppressed,108042,Suppressed,Suppressed,Suppressed
+,"Nebraska","31","2023","2023","White","2106-3",Suppressed,1726189,Suppressed,Suppressed,Suppressed
+,"Nebraska","31","2024 ","2024","White","2106-3",Suppressed,1735119,Suppressed,Suppressed,Suppressed
+,"Nevada","32","2018","2018","Asian","A",Suppressed,264411,Suppressed,Suppressed,Suppressed
+,"Nevada","32","2018","2018","Black or African American","2054-5",Suppressed,305848,Suppressed,Suppressed,Suppressed
+,"Nevada","32","2018","2018","White","2106-3",Suppressed,2253711,Suppressed,Suppressed,Suppressed
+,"Nevada","32","2019","2019","Asian","A",Suppressed,268166,Suppressed,Suppressed,Suppressed
+,"Nevada","32","2019","2019","Black or African American","2054-5",Suppressed,316303,Suppressed,Suppressed,Suppressed
+,"Nevada","32","2019","2019","White","2106-3",Suppressed,2277552,Suppressed,Suppressed,Suppressed
+,"Nevada","32","2020","2020","Black or African American","2054-5",Suppressed,328551,Suppressed,Suppressed,Suppressed
+,"Nevada","32","2020","2020","White","2106-3",Suppressed,2296904,Suppressed,Suppressed,Suppressed
+,"Nevada","32","2021","2021","Asian","A",Suppressed,285911,Suppressed,Suppressed,Suppressed
+,"Nevada","32","2021","2021","Black or African American","2054-5",Suppressed,334455,Suppressed,Suppressed,Suppressed
+,"Nevada","32","2021","2021","White","2106-3",Suppressed,2287445,Suppressed,Suppressed,Suppressed
+,"Nevada","32","2022","2022","Black or African American","2054-5",Suppressed,344357,Suppressed,Suppressed,Suppressed
+,"Nevada","32","2022","2022","White","2106-3",Suppressed,2290214,Suppressed,Suppressed,Suppressed
+,"Nevada","32","2023","2023","Asian","A",Suppressed,310590,Suppressed,Suppressed,Suppressed
+,"Nevada","32","2023","2023","Black or African American","2054-5",Suppressed,351346,Suppressed,Suppressed,Suppressed
+,"Nevada","32","2023","2023","Native Hawaiian or Other Pacific Islander","NHOPI",Suppressed,28514,Suppressed,Suppressed,Suppressed
+,"Nevada","32","2023","2023","White","2106-3",Suppressed,2283527,Suppressed,Suppressed,Suppressed
+,"Nevada","32","2024 ","2024","Black or African American","2054-5",Suppressed,360756,Suppressed,Suppressed,Suppressed
+,"Nevada","32","2024 ","2024","Native Hawaiian or Other Pacific Islander","NHOPI",Suppressed,29756,Suppressed,Suppressed,Suppressed
+,"Nevada","32","2024 ","2024","White","2106-3",Suppressed,2311790,Suppressed,Suppressed,Suppressed
+,"Nevada","32","2024 ","2024","More than one race","M",Suppressed,171640,Suppressed,Suppressed,Suppressed
+,"New Hampshire","33","2019","2019","White","2106-3",Suppressed,1266097,Suppressed,Suppressed,Suppressed
+,"New Hampshire","33","2020","2020","White","2106-3",Suppressed,1269425,Suppressed,Suppressed,Suppressed
+,"New Hampshire","33","2021","2021","White","2106-3",Suppressed,1288649,Suppressed,Suppressed,Suppressed
+,"New Hampshire","33","2022","2022","Asian","A",Suppressed,44265,Suppressed,Suppressed,Suppressed
+,"New Hampshire","33","2022","2022","Black or African American","2054-5",Suppressed,27993,Suppressed,Suppressed,Suppressed
+,"New Hampshire","33","2022","2022","White","2106-3",Suppressed,1291413,Suppressed,Suppressed,Suppressed
+,"New Hampshire","33","2023","2023","White","2106-3",Suppressed,1297231,Suppressed,Suppressed,Suppressed
+,"New Hampshire","33","2024 ","2024","White","2106-3",Suppressed,1300268,Suppressed,Suppressed,Suppressed
+,"New Jersey","34","2018","2018","Black or African American","2054-5",16,1337754,1.2,0.7,1.9
+,"New Jersey","34","2018","2018","White","2106-3",17,6416347,0.3,0.2,0.4
+,"New Jersey","34","2018","2018","More than one race","M",Suppressed,200478,Suppressed,Suppressed,Suppressed
+,"New Jersey","34","2019","2019","Asian","A",Suppressed,886810,Suppressed,Suppressed,Suppressed
+,"New Jersey","34","2019","2019","Black or African American","2054-5",15,1337457,1.1,0.6,1.8
+,"New Jersey","34","2019","2019","White","2106-3",19,6388804,0.3,0.2,0.5
+,"New Jersey","34","2020","2020","Asian","A",Suppressed,908286,Suppressed,Suppressed,Suppressed
+,"New Jersey","34","2020","2020","Black or African American","2054-5",13,1352737,1.0,0.5,1.6
+,"New Jersey","34","2020","2020","White","2106-3",20,6342691,0.3,0.2,0.5
+,"New Jersey","34","2020","2020","More than one race","M",Suppressed,207389,Suppressed,Suppressed,Suppressed
+,"New Jersey","34","2021","2021","Asian","A",Suppressed,957387,Suppressed,Suppressed,Suppressed
+,"New Jersey","34","2021","2021","Black or African American","2054-5",13,1419801,0.9,0.5,1.6
+,"New Jersey","34","2021","2021","White","2106-3",28,6593546,0.4,0.3,0.6
+,"New Jersey","34","2021","2021","More than one race","M",Suppressed,219901,Suppressed,Suppressed,Suppressed
+,"New Jersey","34","2022","2022","Asian","A",Suppressed,976812,Suppressed,Suppressed,Suppressed
+,"New Jersey","34","2022","2022","Black or African American","2054-5",14,1429864,1.0,0.5,1.6
+,"New Jersey","34","2022","2022","White","2106-3",24,6549769,0.4,0.2,0.5
+,"New Jersey","34","2023","2023","Asian","A",Suppressed,988989,Suppressed,Suppressed,Suppressed
+,"New Jersey","34","2023","2023","Black or African American","2054-5",14,1442900,1.0,0.5,1.6
+,"New Jersey","34","2023","2023","White","2106-3",Suppressed,6540982,Suppressed,Suppressed,Suppressed
+,"New Jersey","34","2024 ","2024","Asian","A",Suppressed,1056776,Suppressed,Suppressed,Suppressed
+,"New Jersey","34","2024 ","2024","Black or African American","2054-5",18,1481943,1.2,0.7,1.9
+,"New Jersey","34","2024 ","2024","White","2106-3",12,6612719,0.2,0.1,0.3
+,"New Mexico","35","2018","2018","American Indian or Alaska Native","1002-5",Suppressed,228493,Suppressed,Suppressed,Suppressed
+,"New Mexico","35","2018","2018","White","2106-3",Suppressed,1718901,Suppressed,Suppressed,Suppressed
+,"New Mexico","35","2019","2019","White","2106-3",Suppressed,1716656,Suppressed,Suppressed,Suppressed
+,"New Mexico","35","2020","2020","American Indian or Alaska Native","1002-5",Suppressed,233214,Suppressed,Suppressed,Suppressed
+,"New Mexico","35","2020","2020","Asian","A",Suppressed,39553,Suppressed,Suppressed,Suppressed
+,"New Mexico","35","2020","2020","White","2106-3",Suppressed,1716720,Suppressed,Suppressed,Suppressed
+,"New Mexico","35","2021","2021","American Indian or Alaska Native","1002-5",Suppressed,236809,Suppressed,Suppressed,Suppressed
+,"New Mexico","35","2021","2021","Asian","A",Suppressed,39851,Suppressed,Suppressed,Suppressed
+,"New Mexico","35","2021","2021","White","2106-3",14,1720615,0.8,0.4,1.4
+,"New Mexico","35","2022","2022","American Indian or Alaska Native","1002-5",Suppressed,236149,Suppressed,Suppressed,Suppressed
+,"New Mexico","35","2022","2022","White","2106-3",Suppressed,1714851,Suppressed,Suppressed,Suppressed
+,"New Mexico","35","2023","2023","White","2106-3",Suppressed,1706885,Suppressed,Suppressed,Suppressed
+,"New Mexico","35","2024 ","2024","Asian","A",Suppressed,45430,Suppressed,Suppressed,Suppressed
+,"New Mexico","35","2024 ","2024","White","2106-3",Suppressed,1715139,Suppressed,Suppressed,Suppressed
+,"New York","36","2018","2018","Asian","A",Suppressed,1750013,Suppressed,Suppressed,Suppressed
+,"New York","36","2018","2018","Black or African American","2054-5",30,3447729,0.9,0.6,1.2
+,"New York","36","2018","2018","White","2106-3",31,13619931,0.2,0.2,0.3
+,"New York","36","2018","2018","More than one race","M",Suppressed,507377,Suppressed,Suppressed,Suppressed
+,"New York","36","2019","2019","Asian","A",Suppressed,1753199,Suppressed,Suppressed,Suppressed
+,"New York","36","2019","2019","Black or African American","2054-5",35,3421123,1.0,0.7,1.4
+,"New York","36","2019","2019","White","2106-3",40,13546776,0.3,0.2,0.4
+,"New York","36","2020","2020","Asian","A",Suppressed,1782587,Suppressed,Suppressed,Suppressed
+,"New York","36","2020","2020","Black or African American","2054-5",28,3410644,0.8,0.5,1.2
+,"New York","36","2020","2020","White","2106-3",39,13395980,0.3,0.2,0.4
+,"New York","36","2021","2021","Asian","A",Suppressed,1845668,Suppressed,Suppressed,Suppressed
+,"New York","36","2021","2021","Black or African American","2054-5",36,3499231,1.0,0.7,1.4
+,"New York","36","2021","2021","White","2106-3",44,13711327,0.3,0.2,0.4
+,"New York","36","2021","2021","More than one race","M",Suppressed,546063,Suppressed,Suppressed,Suppressed
+,"New York","36","2022","2022","American Indian or Alaska Native","1002-5",Suppressed,205972,Suppressed,Suppressed,Suppressed
+,"New York","36","2022","2022","Asian","A",Suppressed,1894327,Suppressed,Suppressed,Suppressed
+,"New York","36","2022","2022","Black or African American","2054-5",29,3491532,0.8,0.6,1.2
+,"New York","36","2022","2022","Native Hawaiian or Other Pacific Islander","NHOPI",Suppressed,28627,Suppressed,Suppressed,Suppressed
+,"New York","36","2022","2022","White","2106-3",40,13501459,0.3,0.2,0.4
+,"New York","36","2023","2023","Black or African American","2054-5",27,3457457,0.8,0.5,1.1
+,"New York","36","2023","2023","White","2106-3",26,13408792,0.2,0.1,0.3
+,"New York","36","2024 ","2024","Asian","A",Suppressed,2004140,Suppressed,Suppressed,Suppressed
+,"New York","36","2024 ","2024","Black or African American","2054-5",23,3534129,0.7,0.4,1.0
+,"New York","36","2024 ","2024","White","2106-3",34,13484281,0.3,0.2,0.4
+,"New York","36","2024 ","2024","More than one race","M",Suppressed,583988,Suppressed,Suppressed,Suppressed
+,"North Carolina","37","2018","2018","Black or African American","2054-5",12,2306797,0.5,0.3,0.9
+,"North Carolina","37","2018","2018","White","2106-3",13,7334411,0.2,0.1,0.3
+,"North Carolina","37","2019","2019","American Indian or Alaska Native","1002-5",Suppressed,165597,Suppressed,Suppressed,Suppressed
+,"North Carolina","37","2019","2019","Asian","A",Suppressed,334299,Suppressed,Suppressed,Suppressed
+,"North Carolina","37","2019","2019","Black or African American","2054-5",22,2330563,0.9,0.6,1.4
+,"North Carolina","37","2019","2019","White","2106-3",21,7399487,0.3,0.2,0.4
+,"North Carolina","37","2020","2020","American Indian or Alaska Native","1002-5",Suppressed,168343,Suppressed,Suppressed,Suppressed
+,"North Carolina","37","2020","2020","Asian","A",Suppressed,353258,Suppressed,Suppressed,Suppressed
+,"North Carolina","37","2020","2020","Black or African American","2054-5",40,2357626,1.7,1.2,2.3
+,"North Carolina","37","2020","2020","Native Hawaiian or Other Pacific Islander","NHOPI",Suppressed,14988,Suppressed,Suppressed,Suppressed
+,"North Carolina","37","2020","2020","White","2106-3",23,7449248,0.3,0.2,0.5
+,"North Carolina","37","2021","2021","American Indian or Alaska Native","1002-5",Suppressed,168957,Suppressed,Suppressed,Suppressed
+,"North Carolina","37","2021","2021","Asian","A",Suppressed,358902,Suppressed,Suppressed,Suppressed
+,"North Carolina","37","2021","2021","Black or African American","2054-5",33,2349731,1.4,1.0,2.0
+,"North Carolina","37","2021","2021","White","2106-3",45,7392234,0.6,0.4,0.8
+,"North Carolina","37","2022","2022","American Indian or Alaska Native","1002-5",Suppressed,166226,Suppressed,Suppressed,Suppressed
+,"North Carolina","37","2022","2022","Asian","A",Suppressed,383271,Suppressed,Suppressed,Suppressed
+,"North Carolina","37","2022","2022","Black or African American","2054-5",29,2373876,1.2,0.8,1.8
+,"North Carolina","37","2022","2022","White","2106-3",34,7480293,0.5,0.3,0.6
+,"North Carolina","37","2023","2023","American Indian or Alaska Native","1002-5",Suppressed,172807,Suppressed,Suppressed,Suppressed
+,"North Carolina","37","2023","2023","Black or African American","2054-5",27,2392417,1.1,0.7,1.6
+,"North Carolina","37","2023","2023","White","2106-3",31,7564526,0.4,0.3,0.6
+,"North Carolina","37","2023","2023","More than one race","M",Suppressed,289706,Suppressed,Suppressed,Suppressed
+,"North Carolina","37","2024 ","2024","American Indian or Alaska Native","1002-5",Suppressed,180842,Suppressed,Suppressed,Suppressed
+,"North Carolina","37","2024 ","2024","Black or African American","2054-5",18,2425031,0.7,0.4,1.2
+,"North Carolina","37","2024 ","2024","White","2106-3",17,7677270,0.2,0.1,0.4
+,"North Dakota","38","2019","2019","American Indian or Alaska Native","1002-5",Suppressed,42465,Suppressed,Suppressed,Suppressed
+,"North Dakota","38","2019","2019","White","2106-3",Suppressed,662555,Suppressed,Suppressed,Suppressed
+,"North Dakota","38","2020","2020","Black or African American","2054-5",Suppressed,26634,Suppressed,Suppressed,Suppressed
+,"North Dakota","38","2020","2020","White","2106-3",Suppressed,663899,Suppressed,Suppressed,Suppressed
+,"North Dakota","38","2021","2021","White","2106-3",Suppressed,671664,Suppressed,Suppressed,Suppressed
+,"North Dakota","38","2022","2022","American Indian or Alaska Native","1002-5",Suppressed,41435,Suppressed,Suppressed,Suppressed
+,"North Dakota","38","2022","2022","White","2106-3",Suppressed,675085,Suppressed,Suppressed,Suppressed
+,"North Dakota","38","2023","2023","American Indian or Alaska Native","1002-5",Suppressed,41390,Suppressed,Suppressed,Suppressed
+,"North Dakota","38","2024 ","2024","American Indian or Alaska Native","1002-5",Suppressed,42075,Suppressed,Suppressed,Suppressed
+,"North Dakota","38","2024 ","2024","Black or African American","2054-5",Suppressed,31985,Suppressed,Suppressed,Suppressed
+,"North Dakota","38","2024 ","2024","White","2106-3",Suppressed,682429,Suppressed,Suppressed,Suppressed
+,"Ohio","39","2018","2018","Black or African American","2054-5",Suppressed,1517999,Suppressed,Suppressed,Suppressed
+,"Ohio","39","2018","2018","White","2106-3",18,9571522,0.2,0.1,0.3
+,"Ohio","39","2019","2019","Black or African American","2054-5",14,1525570,0.9,0.5,1.5
+,"Ohio","39","2019","2019","White","2106-3",33,9552736,0.3,0.2,0.5
+,"Ohio","39","2020","2020","Asian","A",Suppressed,304804,Suppressed,Suppressed,Suppressed
+,"Ohio","39","2020","2020","Black or African American","2054-5",15,1535995,1.0,0.5,1.6
+,"Ohio","39","2020","2020","White","2106-3",28,9517953,0.3,0.2,0.4
+,"Ohio","39","2021","2021","Asian","A",Suppressed,312896,Suppressed,Suppressed,Suppressed
+,"Ohio","39","2021","2021","Black or African American","2054-5",25,1560246,1.6,1.0,2.4
+,"Ohio","39","2021","2021","White","2106-3",40,9560342,0.4,0.3,0.6
+,"Ohio","39","2021","2021","More than one race","M",Suppressed,303048,Suppressed,Suppressed,Suppressed
+,"Ohio","39","2022","2022","Asian","A",Suppressed,323165,Suppressed,Suppressed,Suppressed
+,"Ohio","39","2022","2022","Black or African American","2054-5",16,1565976,1.0,0.6,1.7
+,"Ohio","39","2022","2022","White","2106-3",39,9509945,0.4,0.3,0.6
+,"Ohio","39","2023","2023","Asian","A",Suppressed,331040,Suppressed,Suppressed,Suppressed
+,"Ohio","39","2023","2023","Black or African American","2054-5",12,1582177,0.8,0.4,1.3
+,"Ohio","39","2023","2023","White","2106-3",20,9502944,0.2,0.1,0.3
+,"Ohio","39","2024 ","2024","American Indian or Alaska Native","1002-5",Suppressed,41736,Suppressed,Suppressed,Suppressed
+,"Ohio","39","2024 ","2024","Black or African American","2054-5",Suppressed,1610713,Suppressed,Suppressed,Suppressed
+,"Ohio","39","2024 ","2024","White","2106-3",22,9521458,0.2,0.1,0.3
+,"Ohio","39","2024 ","2024","More than one race","M",Suppressed,336337,Suppressed,Suppressed,Suppressed
+,"Oklahoma","40","2018","2018","Black or African American","2054-5",Suppressed,306890,Suppressed,Suppressed,Suppressed
+,"Oklahoma","40","2018","2018","White","2106-3",13,2924365,0.4,0.2,0.8
+,"Oklahoma","40","2018","2018","More than one race","M",Suppressed,245034,Suppressed,Suppressed,Suppressed
+,"Oklahoma","40","2019","2019","American Indian or Alaska Native","1002-5",Suppressed,371104,Suppressed,Suppressed,Suppressed
+,"Oklahoma","40","2019","2019","Asian","A",Suppressed,94253,Suppressed,Suppressed,Suppressed
+,"Oklahoma","40","2019","2019","Black or African American","2054-5",Suppressed,307819,Suppressed,Suppressed,Suppressed
+,"Oklahoma","40","2019","2019","White","2106-3",10,2927354,0.3,0.2,0.6
+,"Oklahoma","40","2019","2019","More than one race","M",Suppressed,247860,Suppressed,Suppressed,Suppressed
+,"Oklahoma","40","2020","2020","American Indian or Alaska Native","1002-5",Suppressed,382154,Suppressed,Suppressed,Suppressed
+,"Oklahoma","40","2020","2020","Black or African American","2054-5",Suppressed,310208,Suppressed,Suppressed,Suppressed
+,"Oklahoma","40","2020","2020","White","2106-3",Suppressed,2925794,Suppressed,Suppressed,Suppressed
+,"Oklahoma","40","2020","2020","More than one race","M",Suppressed,257409,Suppressed,Suppressed,Suppressed
+,"Oklahoma","40","2021","2021","American Indian or Alaska Native","1002-5",Suppressed,386610,Suppressed,Suppressed,Suppressed
+,"Oklahoma","40","2021","2021","Asian","A",Suppressed,98311,Suppressed,Suppressed,Suppressed
+,"Oklahoma","40","2021","2021","Black or African American","2054-5",Suppressed,312869,Suppressed,Suppressed,Suppressed
+,"Oklahoma","40","2021","2021","White","2106-3",12,2917360,0.4,0.2,0.7
+,"Oklahoma","40","2021","2021","More than one race","M",Suppressed,261892,Suppressed,Suppressed,Suppressed
+,"Oklahoma","40","2022","2022","American Indian or Alaska Native","1002-5",Suppressed,382638,Suppressed,Suppressed,Suppressed
+,"Oklahoma","40","2022","2022","Black or African American","2054-5",Suppressed,318339,Suppressed,Suppressed,Suppressed
+,"Oklahoma","40","2022","2022","White","2106-3",10,2936122,0.3,0.2,0.6
+,"Oklahoma","40","2023","2023","American Indian or Alaska Native","1002-5",Suppressed,386895,Suppressed,Suppressed,Suppressed
+,"Oklahoma","40","2023","2023","Asian","A",Suppressed,106828,Suppressed,Suppressed,Suppressed
+,"Oklahoma","40","2023","2023","Black or African American","2054-5",Suppressed,321327,Suppressed,Suppressed,Suppressed
+,"Oklahoma","40","2023","2023","White","2106-3",Suppressed,2954232,Suppressed,Suppressed,Suppressed
+,"Oklahoma","40","2023","2023","More than one race","M",Suppressed,274143,Suppressed,Suppressed,Suppressed
+,"Oklahoma","40","2024 ","2024","American Indian or Alaska Native","1002-5",Suppressed,391203,Suppressed,Suppressed,Suppressed
+,"Oklahoma","40","2024 ","2024","Black or African American","2054-5",Suppressed,325186,Suppressed,Suppressed,Suppressed
+,"Oklahoma","40","2024 ","2024","White","2106-3",Suppressed,2973266,Suppressed,Suppressed,Suppressed
+,"Oklahoma","40","2024 ","2024","More than one race","M",Suppressed,281207,Suppressed,Suppressed,Suppressed
+,"Oregon","41","2018","2018","White","2106-3",Suppressed,3635926,Suppressed,Suppressed,Suppressed
+,"Oregon","41","2019","2019","Asian","A",Suppressed,204739,Suppressed,Suppressed,Suppressed
+,"Oregon","41","2019","2019","Native Hawaiian or Other Pacific Islander","NHOPI",Suppressed,19245,Suppressed,Suppressed,Suppressed
+,"Oregon","41","2019","2019","White","2106-3",Suppressed,3655136,Suppressed,Suppressed,Suppressed
+,"Oregon","41","2020","2020","American Indian or Alaska Native","1002-5",Suppressed,78690,Suppressed,Suppressed,Suppressed
+,"Oregon","41","2020","2020","Asian","A",Suppressed,208564,Suppressed,Suppressed,Suppressed
+,"Oregon","41","2020","2020","Black or African American","2054-5",Suppressed,94923,Suppressed,Suppressed,Suppressed
+,"Oregon","41","2020","2020","White","2106-3",13,3664352,0.4,0.2,0.6
+,"Oregon","41","2020","2020","More than one race","M",Suppressed,174840,Suppressed,Suppressed,Suppressed
+,"Oregon","41","2021","2021","White","2106-3",14,3659596,0.4,0.2,0.6
+,"Oregon","41","2022","2022","American Indian or Alaska Native","1002-5",Suppressed,80145,Suppressed,Suppressed,Suppressed
+,"Oregon","41","2022","2022","Black or African American","2054-5",Suppressed,99222,Suppressed,Suppressed,Suppressed
+,"Oregon","41","2022","2022","White","2106-3",14,3640385,0.4,0.2,0.6
+,"Oregon","41","2023","2023","Asian","A",Suppressed,219823,Suppressed,Suppressed,Suppressed
+,"Oregon","41","2023","2023","White","2106-3",Suppressed,3624265,Suppressed,Suppressed,Suppressed
+,"Oregon","41","2024 ","2024","American Indian or Alaska Native","1002-5",Suppressed,88430,Suppressed,Suppressed,Suppressed
+,"Oregon","41","2024 ","2024","Asian","A",Suppressed,235422,Suppressed,Suppressed,Suppressed
+,"Oregon","41","2024 ","2024","Black or African American","2054-5",Suppressed,107235,Suppressed,Suppressed,Suppressed
+,"Oregon","41","2024 ","2024","White","2106-3",Suppressed,3628147,Suppressed,Suppressed,Suppressed
+,"Pennsylvania","42","2018","2018","Asian","A",Suppressed,474071,Suppressed,Suppressed,Suppressed
+,"Pennsylvania","42","2018","2018","Black or African American","2054-5",10,1531457,0.7,0.3,1.2
+,"Pennsylvania","42","2018","2018","White","2106-3",18,10476085,0.2,0.1,0.3
+,"Pennsylvania","42","2019","2019","Black or African American","2054-5",14,1540092,0.9,0.5,1.5
+,"Pennsylvania","42","2019","2019","White","2106-3",24,10447062,0.2,0.1,0.3
+,"Pennsylvania","42","2019","2019","More than one race","M",Suppressed,272277,Suppressed,Suppressed,Suppressed
+,"Pennsylvania","42","2020","2020","Black or African American","2054-5",10,1551913,0.6,0.3,1.2
+,"Pennsylvania","42","2020","2020","White","2106-3",14,10388566,0.1,0.1,0.2
+,"Pennsylvania","42","2020","2020","More than one race","M",Suppressed,283603,Suppressed,Suppressed,Suppressed
+,"Pennsylvania","42","2021","2021","Asian","A",Suppressed,512050,Suppressed,Suppressed,Suppressed
+,"Pennsylvania","42","2021","2021","Black or African American","2054-5",13,1586231,0.8,0.4,1.4
+,"Pennsylvania","42","2021","2021","White","2106-3",30,10502382,0.3,0.2,0.4
+,"Pennsylvania","42","2021","2021","More than one race","M",Suppressed,296044,Suppressed,Suppressed,Suppressed
+,"Pennsylvania","42","2022","2022","Black or African American","2054-5",12,1582451,0.8,0.4,1.3
+,"Pennsylvania","42","2022","2022","White","2106-3",32,10479634,0.3,0.2,0.4
+,"Pennsylvania","42","2023","2023","Black or African American","2054-5",11,1588520,0.7,0.3,1.2
+,"Pennsylvania","42","2023","2023","White","2106-3",17,10441408,0.2,0.1,0.3
+,"Pennsylvania","42","2023","2023","More than one race","M",Suppressed,315711,Suppressed,Suppressed,Suppressed
+,"Pennsylvania","42","2024 ","2024","Asian","A",Suppressed,584828,Suppressed,Suppressed,Suppressed
+,"Pennsylvania","42","2024 ","2024","Black or African American","2054-5",Suppressed,1619718,Suppressed,Suppressed,Suppressed
+,"Pennsylvania","42","2024 ","2024","White","2106-3",11,10460297,0.1,0.1,0.2
+,"Rhode Island","44","2018","2018","White","2106-3",Suppressed,887259,Suppressed,Suppressed,Suppressed
+,"Rhode Island","44","2019","2019","White","2106-3",Suppressed,885518,Suppressed,Suppressed,Suppressed
+,"Rhode Island","44","2020","2020","White","2106-3",Suppressed,880551,Suppressed,Suppressed,Suppressed
+,"Rhode Island","44","2021","2021","White","2106-3",Suppressed,910242,Suppressed,Suppressed,Suppressed
+,"Rhode Island","44","2022","2022","Black or African American","2054-5",Suppressed,99051,Suppressed,Suppressed,Suppressed
+,"Rhode Island","44","2022","2022","White","2106-3",Suppressed,905102,Suppressed,Suppressed,Suppressed
+,"Rhode Island","44","2023","2023","White","2106-3",Suppressed,903228,Suppressed,Suppressed,Suppressed
+,"Rhode Island","44","2023","2023","More than one race","M",Suppressed,34048,Suppressed,Suppressed,Suppressed
+,"Rhode Island","44","2024 ","2024","Black or African American","2054-5",Suppressed,105806,Suppressed,Suppressed,Suppressed
+,"Rhode Island","44","2024 ","2024","White","2106-3",Suppressed,907310,Suppressed,Suppressed,Suppressed
+,"South Carolina","45","2018","2018","Black or African American","2054-5",Suppressed,1380145,Suppressed,Suppressed,Suppressed
+,"South Carolina","45","2018","2018","White","2106-3",10,3483455,0.3,0.1,0.5
+,"South Carolina","45","2018","2018","More than one race","M",Suppressed,97718,Suppressed,Suppressed,Suppressed
+,"South Carolina","45","2019","2019","Asian","A",Suppressed,94111,Suppressed,Suppressed,Suppressed
+,"South Carolina","45","2019","2019","Black or African American","2054-5",13,1388017,0.9,0.5,1.6
+,"South Carolina","45","2019","2019","White","2106-3",10,3532048,0.3,0.1,0.5
+,"South Carolina","45","2020","2020","Asian","A",Suppressed,98989,Suppressed,Suppressed,Suppressed
+,"South Carolina","45","2020","2020","Black or African American","2054-5",18,1398839,1.3,0.8,2.0
+,"South Carolina","45","2020","2020","White","2106-3",12,3578889,0.3,0.2,0.6
+,"South Carolina","45","2021","2021","Black or African American","2054-5",17,1383427,1.2,0.7,2.0
+,"South Carolina","45","2021","2021","White","2106-3",20,3561602,0.6,0.3,0.9
+,"South Carolina","45","2022","2022","American Indian or Alaska Native","1002-5",Suppressed,30137,Suppressed,Suppressed,Suppressed
+,"South Carolina","45","2022","2022","Black or African American","2054-5",15,1386941,1.1,0.6,1.8
+,"South Carolina","45","2022","2022","White","2106-3",Suppressed,3637779,Suppressed,Suppressed,Suppressed
+,"South Carolina","45","2023","2023","Black or African American","2054-5",Suppressed,1394802,Suppressed,Suppressed,Suppressed
+,"South Carolina","45","2023","2023","White","2106-3",Suppressed,3708583,Suppressed,Suppressed,Suppressed
+,"South Carolina","45","2023","2023","More than one race","M",Suppressed,122059,Suppressed,Suppressed,Suppressed
+,"South Carolina","45","2024 ","2024","Asian","A",Suppressed,118981,Suppressed,Suppressed,Suppressed
+,"South Carolina","45","2024 ","2024","Black or African American","2054-5",11,1407815,0.8,0.4,1.4
+,"South Carolina","45","2024 ","2024","White","2106-3",10,3780966,0.3,0.1,0.5
+,"South Dakota","46","2018","2018","American Indian or Alaska Native","1002-5",Suppressed,79412,Suppressed,Suppressed,Suppressed
+,"South Dakota","46","2018","2018","White","2106-3",Suppressed,744733,Suppressed,Suppressed,Suppressed
+,"South Dakota","46","2019","2019","American Indian or Alaska Native","1002-5",Suppressed,80004,Suppressed,Suppressed,Suppressed
+,"South Dakota","46","2019","2019","Black or African American","2054-5",Suppressed,20332,Suppressed,Suppressed,Suppressed
+,"South Dakota","46","2019","2019","White","2106-3",Suppressed,748070,Suppressed,Suppressed,Suppressed
+,"South Dakota","46","2020","2020","American Indian or Alaska Native","1002-5",Suppressed,80052,Suppressed,Suppressed,Suppressed
+,"South Dakota","46","2020","2020","Black or African American","2054-5",Suppressed,21455,Suppressed,Suppressed,Suppressed
+,"South Dakota","46","2020","2020","White","2106-3",Suppressed,752682,Suppressed,Suppressed,Suppressed
+,"South Dakota","46","2021","2021","American Indian or Alaska Native","1002-5",Suppressed,80491,Suppressed,Suppressed,Suppressed
+,"South Dakota","46","2021","2021","Black or African American","2054-5",Suppressed,22058,Suppressed,Suppressed,Suppressed
+,"South Dakota","46","2021","2021","White","2106-3",Suppressed,753542,Suppressed,Suppressed,Suppressed
+,"South Dakota","46","2021","2021","More than one race","M",Suppressed,23294,Suppressed,Suppressed,Suppressed
+,"South Dakota","46","2022","2022","American Indian or Alaska Native","1002-5",Suppressed,77481,Suppressed,Suppressed,Suppressed
+,"South Dakota","46","2022","2022","White","2106-3",Suppressed,766469,Suppressed,Suppressed,Suppressed
+,"Tennessee","47","2018","2018","Black or African American","2054-5",14,1155631,1.2,0.7,2.0
+,"Tennessee","47","2018","2018","Native Hawaiian or Other Pacific Islander","NHOPI",Suppressed,6496,Suppressed,Suppressed,Suppressed
+,"Tennessee","47","2018","2018","White","2106-3",12,5315272,0.2,0.1,0.4
+,"Tennessee","47","2019","2019","Asian","A",Suppressed,134076,Suppressed,Suppressed,Suppressed
+,"Tennessee","47","2019","2019","Black or African American","2054-5",11,1164461,0.9,0.5,1.7
+,"Tennessee","47","2019","2019","White","2106-3",17,5354405,0.3,0.2,0.5
+,"Tennessee","47","2020","2020","American Indian or Alaska Native","1002-5",Suppressed,33827,Suppressed,Suppressed,Suppressed
+,"Tennessee","47","2020","2020","Asian","A",Suppressed,136836,Suppressed,Suppressed,Suppressed
+,"Tennessee","47","2020","2020","Black or African American","2054-5",18,1172146,1.5,0.9,2.4
+,"Tennessee","47","2020","2020","Native Hawaiian or Other Pacific Islander","NHOPI",Suppressed,7165,Suppressed,Suppressed,Suppressed
+,"Tennessee","47","2020","2020","White","2106-3",32,5393461,0.6,0.4,0.8
+,"Tennessee","47","2021","2021","Black or African American","2054-5",22,1184041,1.9,1.2,2.8
+,"Tennessee","47","2021","2021","White","2106-3",39,5457887,0.7,0.5,1.0
+,"Tennessee","47","2022","2022","Black or African American","2054-5",16,1180864,1.4,0.8,2.2
+,"Tennessee","47","2022","2022","White","2106-3",29,5521401,0.5,0.4,0.8
+,"Tennessee","47","2022","2022","More than one race","M",Suppressed,158205,Suppressed,Suppressed,Suppressed
+,"Tennessee","47","2023","2023","Asian","A",Suppressed,150903,Suppressed,Suppressed,Suppressed
+,"Tennessee","47","2023","2023","Black or African American","2054-5",17,1177596,1.4,0.8,2.3
+,"Tennessee","47","2023","2023","White","2106-3",21,5584730,0.4,0.2,0.6
+,"Tennessee","47","2024 ","2024","Asian","A",Suppressed,164855,Suppressed,Suppressed,Suppressed
+,"Tennessee","47","2024 ","2024","Black or African American","2054-5",13,1187324,1.1,0.6,1.9
+,"Tennessee","47","2024 ","2024","White","2106-3",12,5649772,0.2,0.1,0.4
+,"Tennessee","47","2024 ","2024","More than one race","M",Suppressed,171552,Suppressed,Suppressed,Suppressed
+,"Texas","48","2018","2018","Asian","A",Suppressed,1486266,Suppressed,Suppressed,Suppressed
+,"Texas","48","2018","2018","Black or African American","2054-5",25,3673855,0.7,0.4,1.0
+,"Texas","48","2018","2018","White","2106-3",67,22624867,0.3,0.2,0.4
+,"Texas","48","2019","2019","Asian","A",Suppressed,1510470,Suppressed,Suppressed,Suppressed
+,"Texas","48","2019","2019","Black or African American","2054-5",22,3739221,0.6,0.4,0.9
+,"Texas","48","2019","2019","White","2106-3",64,22806130,0.3,0.2,0.4
+,"Texas","48","2020","2020","Asian","A",10,1584830,0.6,0.3,1.2
+,"Texas","48","2020","2020","Black or African American","2054-5",38,3844253,1.0,0.7,1.4
+,"Texas","48","2020","2020","Native Hawaiian or Other Pacific Islander","NHOPI",Suppressed,45057,Suppressed,Suppressed,Suppressed
+,"Texas","48","2020","2020","White","2106-3",106,22958002,0.5,0.4,0.5
+,"Texas","48","2021","2021","American Indian or Alaska Native","1002-5",Suppressed,314130,Suppressed,Suppressed,Suppressed
+,"Texas","48","2021","2021","Asian","A",Suppressed,1616815,Suppressed,Suppressed,Suppressed
+,"Texas","48","2021","2021","Black or African American","2054-5",50,3894860,1.3,1.0,1.7
+,"Texas","48","2021","2021","White","2106-3",153,23012250,0.7,0.6,0.8
+,"Texas","48","2021","2021","More than one race","M",Suppressed,643620,Suppressed,Suppressed,Suppressed
+,"Texas","48","2022","2022","Asian","A",Suppressed,1716675,Suppressed,Suppressed,Suppressed
+,"Texas","48","2022","2022","Black or African American","2054-5",35,4020772,0.9,0.6,1.2
+,"Texas","48","2022","2022","Native Hawaiian or Other Pacific Islander","NHOPI",Suppressed,48656,Suppressed,Suppressed,Suppressed
+,"Texas","48","2022","2022","White","2106-3",114,23242116,0.5,0.4,0.6
+,"Texas","48","2022","2022","More than one race","M",Suppressed,678910,Suppressed,Suppressed,Suppressed
+,"Texas","48","2023","2023","American Indian or Alaska Native","1002-5",Suppressed,331189,Suppressed,Suppressed,Suppressed
+,"Texas","48","2023","2023","Asian","A",Suppressed,1819202,Suppressed,Suppressed,Suppressed
+,"Texas","48","2023","2023","Black or African American","2054-5",35,4157785,0.8,0.6,1.2
+,"Texas","48","2023","2023","White","2106-3",83,23436057,0.4,0.3,0.4
+,"Texas","48","2023","2023","More than one race","M",Suppressed,708640,Suppressed,Suppressed,Suppressed
+,"Texas","48","2024 ","2024","American Indian or Alaska Native","1002-5",Suppressed,357871,Suppressed,Suppressed,Suppressed
+,"Texas","48","2024 ","2024","Asian","A",Suppressed,2005779,Suppressed,Suppressed,Suppressed
+,"Texas","48","2024 ","2024","Black or African American","2054-5",31,4288977,0.7,0.5,1.0
+,"Texas","48","2024 ","2024","White","2106-3",90,23840793,0.4,0.3,0.5
+,"Texas","48","2024 ","2024","More than one race","M",Suppressed,744738,Suppressed,Suppressed,Suppressed
+,"Utah","49","2018","2018","American Indian or Alaska Native","1002-5",Suppressed,48628,Suppressed,Suppressed,Suppressed
+,"Utah","49","2018","2018","White","2106-3",Suppressed,2865634,Suppressed,Suppressed,Suppressed
+,"Utah","49","2019","2019","American Indian or Alaska Native","1002-5",Suppressed,49720,Suppressed,Suppressed,Suppressed
+,"Utah","49","2019","2019","Black or African American","2054-5",Suppressed,47537,Suppressed,Suppressed,Suppressed
+,"Utah","49","2019","2019","White","2106-3",11,2904132,0.4,0.2,0.7
+,"Utah","49","2020","2020","Native Hawaiian or Other Pacific Islander","NHOPI",Suppressed,36571,Suppressed,Suppressed,Suppressed
+,"Utah","49","2020","2020","White","2106-3",Suppressed,2938461,Suppressed,Suppressed,Suppressed
+,"Utah","49","2021","2021","American Indian or Alaska Native","1002-5",Suppressed,52657,Suppressed,Suppressed,Suppressed
+,"Utah","49","2021","2021","Black or African American","2054-5",Suppressed,50597,Suppressed,Suppressed,Suppressed
+,"Utah","49","2021","2021","White","2106-3",13,3013038,0.4,0.2,0.7
+,"Utah","49","2021","2021","More than one race","M",Suppressed,93796,Suppressed,Suppressed,Suppressed
+,"Utah","49","2022","2022","White","2106-3",Suppressed,3043600,Suppressed,Suppressed,Suppressed
+,"Utah","49","2023","2023","Black or African American","2054-5",Suppressed,55081,Suppressed,Suppressed,Suppressed
+,"Utah","49","2023","2023","White","2106-3",Suppressed,3068788,Suppressed,Suppressed,Suppressed
+,"Utah","49","2024 ","2024","White","2106-3",Suppressed,3125961,Suppressed,Suppressed,Suppressed
+,"Vermont","50","2019","2019","White","2106-3",Suppressed,588102,Suppressed,Suppressed,Suppressed
+,"Virginia","51","2018","2018","American Indian or Alaska Native","1002-5",Suppressed,46409,Suppressed,Suppressed,Suppressed
+,"Virginia","51","2018","2018","Asian","A",Suppressed,589046,Suppressed,Suppressed,Suppressed
+,"Virginia","51","2018","2018","Black or African American","2054-5",Suppressed,1691267,Suppressed,Suppressed,Suppressed
+,"Virginia","51","2018","2018","White","2106-3",12,5918670,0.2,0.1,0.4
+,"Virginia","51","2019","2019","Black or African American","2054-5",15,1696911,0.9,0.5,1.5
+,"Virginia","51","2019","2019","White","2106-3",17,5922648,0.3,0.2,0.5
+,"Virginia","51","2020","2020","Asian","A",Suppressed,610373,Suppressed,Suppressed,Suppressed
+,"Virginia","51","2020","2020","Black or African American","2054-5",13,1713129,0.8,0.4,1.3
+,"Virginia","51","2020","2020","White","2106-3",31,5928117,0.5,0.4,0.7
+,"Virginia","51","2020","2020","More than one race","M",Suppressed,280406,Suppressed,Suppressed,Suppressed
+,"Virginia","51","2021","2021","Black or African American","2054-5",23,1729436,1.3,0.8,2.0
+,"Virginia","51","2021","2021","White","2106-3",35,5942209,0.6,0.4,0.8
+,"Virginia","51","2021","2021","More than one race","M",Suppressed,289735,Suppressed,Suppressed,Suppressed
+,"Virginia","51","2022","2022","Asian","A",Suppressed,637656,Suppressed,Suppressed,Suppressed
+,"Virginia","51","2022","2022","Black or African American","2054-5",25,1737910,1.4,0.9,2.1
+,"Virginia","51","2022","2022","White","2106-3",31,5947332,0.5,0.4,0.7
+,"Virginia","51","2022","2022","More than one race","M",Suppressed,299149,Suppressed,Suppressed,Suppressed
+,"Virginia","51","2023","2023","Asian","A",Suppressed,645027,Suppressed,Suppressed,Suppressed
+,"Virginia","51","2023","2023","Black or African American","2054-5",10,1744373,0.6,0.3,1.1
+,"Virginia","51","2023","2023","White","2106-3",17,5954674,0.3,0.2,0.5
+,"Virginia","51","2023","2023","More than one race","M",Suppressed,306447,Suppressed,Suppressed,Suppressed
+,"Virginia","51","2024 ","2024","Asian","A",Suppressed,675783,Suppressed,Suppressed,Suppressed
+,"Virginia","51","2024 ","2024","Black or African American","2054-5",16,1759626,0.9,0.5,1.5
+,"Virginia","51","2024 ","2024","White","2106-3",Suppressed,5987047,Suppressed,Suppressed,Suppressed
+,"Washington","53","2018","2018","American Indian or Alaska Native","1002-5",Suppressed,144450,Suppressed,Suppressed,Suppressed
+,"Washington","53","2018","2018","Black or African American","2054-5",Suppressed,322826,Suppressed,Suppressed,Suppressed
+,"Washington","53","2018","2018","Native Hawaiian or Other Pacific Islander","NHOPI",Suppressed,59001,Suppressed,Suppressed,Suppressed
+,"Washington","53","2018","2018","White","2106-3",16,5944924,0.3,0.2,0.4
+,"Washington","53","2019","2019","American Indian or Alaska Native","1002-5",Suppressed,146799,Suppressed,Suppressed,Suppressed
+,"Washington","53","2019","2019","Asian","A",Suppressed,727986,Suppressed,Suppressed,Suppressed
+,"Washington","53","2019","2019","Black or African American","2054-5",Suppressed,331924,Suppressed,Suppressed,Suppressed
+,"Washington","53","2019","2019","Native Hawaiian or Other Pacific Islander","NHOPI",Suppressed,60349,Suppressed,Suppressed,Suppressed
+,"Washington","53","2019","2019","White","2106-3",20,5977696,0.3,0.2,0.5
+,"Washington","53","2020","2020","American Indian or Alaska Native","1002-5",Suppressed,149705,Suppressed,Suppressed,Suppressed
+,"Washington","53","2020","2020","Asian","A",Suppressed,757033,Suppressed,Suppressed,Suppressed
+,"Washington","53","2020","2020","Black or African American","2054-5",Suppressed,340660,Suppressed,Suppressed,Suppressed
+,"Washington","53","2020","2020","Native Hawaiian or Other Pacific Islander","NHOPI",Suppressed,61541,Suppressed,Suppressed,Suppressed
+,"Washington","53","2020","2020","White","2106-3",Suppressed,5992328,Suppressed,Suppressed,Suppressed
+,"Washington","53","2020","2020","More than one race","M",Suppressed,392345,Suppressed,Suppressed,Suppressed
+,"Washington","53","2021","2021","American Indian or Alaska Native","1002-5",Suppressed,152807,Suppressed,Suppressed,Suppressed
+,"Washington","53","2021","2021","Asian","A",Suppressed,775470,Suppressed,Suppressed,Suppressed
+,"Washington","53","2021","2021","Black or African American","2054-5",Suppressed,348170,Suppressed,Suppressed,Suppressed
+,"Washington","53","2021","2021","Native Hawaiian or Other Pacific Islander","NHOPI",Suppressed,63112,Suppressed,Suppressed,Suppressed
+,"Washington","53","2021","2021","White","2106-3",15,5995925,0.3,0.1,0.4
+,"Washington","53","2021","2021","More than one race","M",Suppressed,403208,Suppressed,Suppressed,Suppressed
+,"Washington","53","2022","2022","American Indian or Alaska Native","1002-5",Suppressed,154178,Suppressed,Suppressed,Suppressed
+,"Washington","53","2022","2022","Asian","A",Suppressed,814238,Suppressed,Suppressed,Suppressed
+,"Washington","53","2022","2022","Black or African American","2054-5",Suppressed,357430,Suppressed,Suppressed,Suppressed
+,"Washington","53","2022","2022","White","2106-3",Suppressed,5982306,Suppressed,Suppressed,Suppressed
+,"Washington","53","2022","2022","More than one race","M",Suppressed,411661,Suppressed,Suppressed,Suppressed
+,"Washington","53","2023","2023","American Indian or Alaska Native","1002-5",Suppressed,157215,Suppressed,Suppressed,Suppressed
+,"Washington","53","2023","2023","Black or African American","2054-5",Suppressed,364647,Suppressed,Suppressed,Suppressed
+,"Washington","53","2023","2023","White","2106-3",14,5963225,0.2,0.1,0.4
+,"Washington","53","2023","2023","More than one race","M",Suppressed,419579,Suppressed,Suppressed,Suppressed
+,"Washington","53","2024 ","2024","American Indian or Alaska Native","1002-5",Suppressed,163476,Suppressed,Suppressed,Suppressed
+,"Washington","53","2024 ","2024","Asian","A",Suppressed,911228,Suppressed,Suppressed,Suppressed
+,"Washington","53","2024 ","2024","Black or African American","2054-5",Suppressed,380439,Suppressed,Suppressed,Suppressed
+,"Washington","53","2024 ","2024","White","2106-3",18,5997386,0.3,0.2,0.5
+,"Washington","53","2024 ","2024","More than one race","M",Suppressed,432799,Suppressed,Suppressed,Suppressed
+,"West Virginia","54","2018","2018","White","2106-3",10,1687993,0.6,0.3,1.1
+,"West Virginia","54","2019","2019","Black or African American","2054-5",Suppressed,64610,Suppressed,Suppressed,Suppressed
+,"West Virginia","54","2019","2019","White","2106-3",Suppressed,1675122,Suppressed,Suppressed,Suppressed
+,"West Virginia","54","2020","2020","Black or African American","2054-5",Suppressed,65244,Suppressed,Suppressed,Suppressed
+,"West Virginia","54","2020","2020","White","2106-3",Suppressed,1665040,Suppressed,Suppressed,Suppressed
+,"West Virginia","54","2021","2021","Black or African American","2054-5",Suppressed,66240,Suppressed,Suppressed,Suppressed
+,"West Virginia","54","2021","2021","White","2106-3",Suppressed,1660372,Suppressed,Suppressed,Suppressed
+,"West Virginia","54","2022","2022","Black or African American","2054-5",Suppressed,66210,Suppressed,Suppressed,Suppressed
+,"West Virginia","54","2022","2022","White","2106-3",Suppressed,1648034,Suppressed,Suppressed,Suppressed
+,"West Virginia","54","2023","2023","White","2106-3",Suppressed,1642905,Suppressed,Suppressed,Suppressed
+,"West Virginia","54","2024 ","2024","White","2106-3",Suppressed,1638139,Suppressed,Suppressed,Suppressed
+,"Wisconsin","55","2018","2018","Black or African American","2054-5",Suppressed,389047,Suppressed,Suppressed,Suppressed
+,"Wisconsin","55","2018","2018","White","2106-3",Suppressed,5063526,Suppressed,Suppressed,Suppressed
+,"Wisconsin","55","2019","2019","American Indian or Alaska Native","1002-5",Suppressed,68628,Suppressed,Suppressed,Suppressed
+,"Wisconsin","55","2019","2019","Black or African American","2054-5",Suppressed,390543,Suppressed,Suppressed,Suppressed
+,"Wisconsin","55","2019","2019","White","2106-3",Suppressed,5067781,Suppressed,Suppressed,Suppressed
+,"Wisconsin","55","2020","2020","Asian","A",Suppressed,183087,Suppressed,Suppressed,Suppressed
+,"Wisconsin","55","2020","2020","Black or African American","2054-5",Suppressed,393117,Suppressed,Suppressed,Suppressed
+,"Wisconsin","55","2020","2020","White","2106-3",11,5058584,0.2,0.1,0.4
+,"Wisconsin","55","2020","2020","More than one race","M",Suppressed,124364,Suppressed,Suppressed,Suppressed
+,"Wisconsin","55","2021","2021","American Indian or Alaska Native","1002-5",Suppressed,71663,Suppressed,Suppressed,Suppressed
+,"Wisconsin","55","2021","2021","Asian","A",Suppressed,186678,Suppressed,Suppressed,Suppressed
+,"Wisconsin","55","2021","2021","Black or African American","2054-5",Suppressed,398693,Suppressed,Suppressed,Suppressed
+,"Wisconsin","55","2021","2021","White","2106-3",11,5106775,0.2,0.1,0.4
+,"Wisconsin","55","2022","2022","Asian","A",Suppressed,190698,Suppressed,Suppressed,Suppressed
+,"Wisconsin","55","2022","2022","Black or African American","2054-5",Suppressed,390428,Suppressed,Suppressed,Suppressed
+,"Wisconsin","55","2022","2022","White","2106-3",15,5103755,0.3,0.2,0.5
+,"Wisconsin","55","2023","2023","American Indian or Alaska Native","1002-5",Suppressed,73289,Suppressed,Suppressed,Suppressed
+,"Wisconsin","55","2023","2023","Asian","A",Suppressed,195770,Suppressed,Suppressed,Suppressed
+,"Wisconsin","55","2023","2023","Black or African American","2054-5",Suppressed,392333,Suppressed,Suppressed,Suppressed
+,"Wisconsin","55","2023","2023","White","2106-3",12,5109837,0.2,0.1,0.4
+,"Wisconsin","55","2024 ","2024","Asian","A",Suppressed,210750,Suppressed,Suppressed,Suppressed
+,"Wisconsin","55","2024 ","2024","Black or African American","2054-5",Suppressed,399186,Suppressed,Suppressed,Suppressed
+,"Wisconsin","55","2024 ","2024","White","2106-3",Suppressed,5132525,Suppressed,Suppressed,Suppressed
+,"Wyoming","56","2018","2018","White","2106-3",Suppressed,534943,Suppressed,Suppressed,Suppressed
+,"Wyoming","56","2019","2019","White","2106-3",Suppressed,535371,Suppressed,Suppressed,Suppressed
+,"Wyoming","56","2020","2020","Asian","A",Suppressed,6394,Suppressed,Suppressed,Suppressed
+,"Wyoming","56","2020","2020","White","2106-3",Suppressed,538519,Suppressed,Suppressed,Suppressed
+,"Wyoming","56","2021","2021","White","2106-3",Suppressed,534669,Suppressed,Suppressed,Suppressed
+,"Wyoming","56","2022","2022","Black or African American","2054-5",Suppressed,7162,Suppressed,Suppressed,Suppressed
+,"Wyoming","56","2022","2022","White","2106-3",Suppressed,536573,Suppressed,Suppressed,Suppressed
+,"Wyoming","56","2023","2023","Asian","A",Suppressed,6723,Suppressed,Suppressed,Suppressed
+,"Wyoming","56","2023","2023","White","2106-3",Suppressed,538988,Suppressed,Suppressed,Suppressed
+,"Wyoming","56","2024 ","2024","White","2106-3",Suppressed,540996,Suppressed,Suppressed,Suppressed
+"---"
+"Dataset: Underlying Cause of Death, 2018-2024, Single Race"
+"Query Parameters:"
+"ICD-10 Codes: O00-O99 (Pregnancy, childbirth and the puerperium)"
+"Group By: State; Year; Single Race 6"
+"Show Totals: Disabled"
+"Show Zero Values: False"
+"Show Suppressed: True"
+"Calculate Rates Per: 100,000"
+"Rate Options: Default intercensal populations for years 2001-2009 (except Infant Age Groups)"
+"---"
+"Help: See http://wonder.cdc.gov/wonder/help/ucd-expanded.html for more information."
+"---"
+"Query Date: Jun 15, 2026 9:22:37 PM"
+"---"
+"Suggested Citation: Centers for Disease Control and Prevention, National Center for Health Statistics. National Vital Statistics"
+"System, Mortality 2018-2024 on CDC WONDER Online Database, released in 2026. Data are from the Multiple Cause of Death Files,"
+"2018-2024, as compiled from data provided by the 57 vital statistics jurisdictions through the Vital Statistics Cooperative"
+"Program. Accessed at http://wonder.cdc.gov/ucd-icd10-expanded.html on Jun 15, 2026 9:22:37 PM"
+"---"
+Messages:
+"1. Totals are not available for these results due to suppression constraints. More Information:"
+"http://wonder.cdc.gov/wonder/help/faq.html#Privacy."
+"2. Rows with zero Deaths are hidden. Use Quick Options above to show zero rows."
+"---"
+Caveats:
+"1. Data are Suppressed when the data meet the criteria for confidentiality constraints. More information:"
+"http://wonder.cdc.gov/wonder/help/ucd-expanded.html#Assurance of Confidentiality."
+"2. The method used to calculate 95% confidence intervals is documented here: More information:"
+"http://wonder.cdc.gov/wonder/help/ucd-expanded.html#Confidence-Intervals."
+"3. The population figures for year 2024 are single-race estimates of the July 1 resident population, from the Vintage 2024"
+"postcensal series released by the Census Bureau on June 27, 2024. The 2024 series is based on the Modified Blended Base produced"
+"by the US Census Bureau in lieu of the April 1, 2020 decennial population count. The Modified Blended Base consists of the blend"
+"of Vintage 2020 postcensal population estimates for April 1, 2020, 2020 Demographic Analysis Estimates, and 2020 Census data"
+"from the internal Census Edited File (CEF). The population figures for year 2023 are single-race estimates of the July 1"
+"resident population, from the Vintage 2023 postcensal series released by the Census Bureau on June 27, 2024. The 2023 series is"
+"based on the Modified Blended Base produced by the US Census Bureau in lieu of the April 1, 2020 decennial population count. The"
+"Modified Blended Base consists of the blend of Vintage 2020 postcensal population estimates for April 1, 2020, 2020 Demographic"
+"Analysis Estimates, and 2020 Census data from the internal Census Edited File (CEF). The population figures for years 2022 are"
+"single-race estimates of the July 1 resident population, from the Vintage 2022 postcensal series released by the Census Bureau"
+"on June 22, 2023. The 2022 series is based on the Modified Blended Base produced by the US Census Bureau in lieu of the April 1,"
+"2020 decennial population count. The Modified Blended Base consists of the blend of Vintage 2020 postcensal population estimates"
+"for April 1, 2020, 2020 Demographic Analysis Estimates, and 2020 Census data from the internal Census Edited File (CEF). The"
+"population figures for years 2021 are single-race estimates of the July 1 resident population, based on the Blended Base"
+"produced by the US Census Bureau in lieu of the April 1, 2020 decennial population count, from the Vintage 2021 postcensal"
+"series released by the Census Bureau on June 30, 2022. The population figures for year 2020 are single-race estimates of the"
+"July 1 resident population, from the Vintage 2020 postcensal series based on April 2010 Census, released by the Census Bureau on"
+"July 27, 2021. The population figures for year 2019 are single-race estimates of the July 1 resident population, from the"
+"Vintage 2019 postcensal series based on April 2010 Census, released by the Census Bureau on June 25, 2020. The population"
+"figures for year 2018 are single-race estimates of the July 1 resident population, from the Vintage 2018 postcensal series based"
+"on April 2010 Census, released by the Census Bureau on June 20, 2019. More information:"
+"http://wonder.cdc.gov/wonder/help/ucd-expanded.html#Population Data."
+"4. The population figures used in the calculation of death rates for the age group 'under 1 year' are the estimates of the"
+"resident population that is under one year of age. More information: http://wonder.cdc.gov/wonder/help/ucd-expanded.html#Age"
+"Group."
+"5. Beginning with the 2018 data, changes have been implemented that affect the counts for ICD-10 cause of death codes O00-O99"
+"compared to previous practice. In addition, data for the cause of death codes O00-O99 for 2003 through 2017 reflect differences"
+"in information available to individual states and probable errors. Caution should be used in interpreting these data. More"
+"information can be found at: https://www.cdc.gov/nchs/maternal-mortality/."
+"6. Connecticut population estimates for 2022 and later years are reported for 9 planning regions as county equivalent areas,"
+"instead of the former 8 legacy counties in the Vintage 2022 postcensal series released by the Census Bureau on June 22, 2023,"
+"and in the Vintage 2023 postcensal series released by the Census Bureau on June 27, 2024. Populations estimates for the former"
+"counties are not available for 2022 and later years. More information:"
+"http://wonder.cdc.gov/wonder/help/ucd-expanded.html#Connecticut-2022."
+"7. After the creation of the final 2023 dataset, North Carolina updated the cause of death information for over 900 death"
+"certificates to include a cause of death code indicating drug overdose (ICD-10 underlying cause-of-death codes: X40-X44,"
+"X60-X64, X85, and Y10-Y14). Jurisdictions can continue to update death certificates after the closing of the mortality file. As"
+"a result, users should consider that the actual death count for drug overdose deaths for North Carolina in 2023 is over 4,400"
+"deaths, with a crude rate of approximately 41.0 per 100,000 population, and an age-adjusted rate of approximately 42.1 per"
+"100,000 population. These deaths will not be updated on the final mortality datasets."
