@@ -2,7 +2,7 @@
 
 > A data storytelling project examining how the 2022 overturning of Roe v. Wade reshaped reproductive healthcare access, outcomes, and disparities across the United States.
 
-![Status](https://img.shields.io/badge/status-in%20progress-blue) ![Python](https://img.shields.io/badge/python-3.11-teal) ![Streamlit](https://img.shields.io/badge/dashboard-Streamlit-purple)
+![Status](https://img.shields.io/badge/status-complete-blue) ![Python](https://img.shields.io/badge/python-3.11-teal) ![Streamlit](https://img.shields.io/badge/dashboard-Streamlit-purple)
 
 ---
 
